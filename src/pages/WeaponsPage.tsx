@@ -90,6 +90,8 @@ const weaponColumns: SpecColumn<Weapon>[] = [
   { key: "reload", label: "リロード", hint: "秒", get: (w) => w.reloadSeconds, better: "low", format: (w) => (w.reloadByRound ? `${w.reloadSeconds}/発` : w.reloadSeconds) },
   { key: "range", label: "減衰なし距離", hint: "m", get: (w) => w.fullDamageRange, better: "high", bar: true },
   { key: "dps", label: "DPS", hint: "胴・理論値", get: (w) => w.dps, better: "high", bar: true, derived: true },
+  { key: "ttk0", label: "倒すまで", hint: "裸・秒", get: (w) => (w.dps ? Math.round((100 / w.dps) * 100) / 100 : null), better: "low", derived: true },
+  { key: "ttk4", label: "倒すまで", hint: "ヘビー・秒", get: (w) => (w.dps ? Math.round((200 / w.dps) * 100) / 100 : null), better: "low", derived: true },
   { key: "hdps", label: "HS DPS", hint: "理論値", get: (w) => w.headDps, better: "high", derived: true },
   { key: "magdmg", label: "1マガジン", hint: "総ダメージ", get: (w) => w.magDamage, better: "high", derived: true },
   { key: "tte", label: "撃ち切り", hint: "秒", get: (w) => w.timeToEmpty, derived: true },
@@ -282,7 +284,7 @@ export default function WeaponsPage() {
           <p>
             ダメージは胴体への1発あたり（アーマー適用前）。<span className="text-money">算出</span>の列は本サイトの理論値：DPS＝ダメージ×弾数×連射速度÷60（ショットガンは全弾命中時）、HS DPS＝DPS×HS倍率、1マガジン＝ダメージ×弾数×装弾数、撃ち切り＝装弾数÷（連射速度÷60）。リロード・距離減衰・命中率は考慮していません。
           </p>
-          <p>武器種はゲーム内の説明文から本サイトが分類したものです。「入手」列：研究＝Shipmentsで研究して購入、🛒＝街の店でも買える（店の買値）、📍＝強盗スポットで見つかる、🔀＝ランダム、✨＝特別な入手方法。行を開くと詳細。店の品ぞろえと買値は Rob Run Guide の Looty Bay マップデータ。「研究不可」はShipmentsのツリーに無いアイテム。</p>
+          <p>武器種はゲーム内の説明文から本サイトが分類したものです。「倒すまで」は体力100（救急キットの回復量から推定）、ヘビーアーマーはアーマー値100がダメージを全部肩代わりすると仮定し、全弾が胴に当たった場合の理論値（未確認の前提を含む）。「入手」列：研究＝Shipmentsで研究して購入、🛒＝街の店でも買える（店の買値）、📍＝強盗スポットで見つかる、🔀＝ランダム、✨＝特別な入手方法。行を開くと詳細。店の品ぞろえと買値は Rob Run Guide の Looty Bay マップデータ。「研究不可」はShipmentsのツリーに無いアイテム。</p>
         </div>
       </div>
     </div>
