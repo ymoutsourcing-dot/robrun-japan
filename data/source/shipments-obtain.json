@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "note": "Shipments（研究ツリー）のアイテムのうち、Looty Bay の店で売っている・強盗スポットで見つかるもの（Rob Run Guide の Looty Bay マップデータ）。",
+  "note": "Shipments（研究ツリー）のアイテムのうち、Looty Bay の店で売っている・強盗スポットで見つかるもの（Rob Run Guide の Looty Bay マップデータ）。 Shipments 対象外の装備（vest5_m1・lmg_m2）は robrun.info／Rob Run Guide の報告データ。",
   "retrievedAt": "2026-11-28"
  },
  "items": {
@@ -740,6 +740,12 @@
     "building-27",
     "building-28"
    ]
+  },
+  "vest5_m1": {
+   "random": true
+  },
+  "lmg_m2": {
+   "special": "警察署の武器庫（入るには「IDカード（警察署の武器庫）」が必要）で見つかったという報告がある（Rob Run Guide の報告データ）。"
   }
  }
 }

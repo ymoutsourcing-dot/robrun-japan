@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { Info, Lock, Search, X } from "lucide-react";
+import { Info, Lock, MapPin, Search, ShoppingCart, Shuffle, Sparkles, X } from "lucide-react";
+import { ObtainLines, shipmentObtain } from "../components/ObtainInfo";
 import { equipment } from "../lib/equipment";
 import { getItem, normalize } from "../lib/data";
 import { ItemSummary, PlainSummary } from "../components/ItemSummary";
@@ -29,6 +30,30 @@ function costColumns<T extends EquipmentCommon>(): SpecColumn<T>[] {
       format: (r) => (r.inShipments ? <span className="text-money">{money(r.researchCost)}</span> : <span className="text-muted">研究不可</span>),
     },
     { key: "purchase", label: "購入価格", get: (r) => r.purchaseCost, better: "low", format: (r) => <span className={r.purchaseCost === null ? "text-muted" : ""}>{money(r.purchaseCost)}</span> },
+    {
+      key: "obtain",
+      label: "入手",
+      hint: "店の買値",
+      get: (r) => shipmentObtain[r.id]?.shops?.[0]?.price ?? null,
+      format: (r) => {
+        const o = shipmentObtain[r.id];
+        return (
+          <span className="inline-flex items-center justify-end gap-1 font-sans text-xs">
+            {r.inShipments && <span className="text-muted">研究</span>}
+            {o?.shops && (
+              <span className="inline-flex items-center gap-0.5 text-sky-300">
+                <ShoppingCart size={12} />
+                <span className="font-mono">{money(o.shops[0].price)}</span>
+              </span>
+            )}
+            {o?.loot && <MapPin size={12} className="text-neon" />}
+            {o?.random && <Shuffle size={12} className="text-yellow-300" />}
+            {o?.special && <Sparkles size={12} className="text-pink-300" />}
+            {!r.inShipments && !o && <span className="text-muted">未確認</span>}
+          </span>
+        );
+      },
+    },
     { key: "sale", label: "売却価格", get: (r) => r.salePrice, format: (r) => <span className={r.salePrice === null ? "text-muted" : ""}>{money(r.salePrice)}</span> },
     {
       key: "level",
@@ -94,7 +119,19 @@ const bagColumns: SpecColumn<Bag>[] = [
 
 const expandOf = (r: EquipmentCommon) => {
   const it = r.inShipments ? getItem(r.id) : undefined;
-  return it ? <ItemSummary item={it} /> : <PlainSummary descriptionJa={r.descriptionJa} sourceUrl={r.sourceUrl} />;
+  if (it) return <ItemSummary item={it} />;
+  const o = shipmentObtain[r.id];
+  return (
+    <div>
+      <PlainSummary descriptionJa={r.descriptionJa} sourceUrl={r.sourceUrl} note={o ? "Shipmentsの研究ツリーには無いアイテムです。" : undefined} />
+      {o && (
+        <div className="mx-3 mb-3 space-y-1 rounded-md border border-line/60 p-2 text-xs">
+          <p className="font-bold text-neon">入手方法</p>
+          <ObtainLines o={o} />
+        </div>
+      )}
+    </div>
+  );
 };
 
 const nameOf = (r: EquipmentCommon) => ({
@@ -244,7 +281,7 @@ export default function WeaponsPage() {
           <p>
             ダメージは胴体への1発あたり（アーマー適用前）。<span className="text-money">算出</span>の列は本サイトの理論値：DPS＝ダメージ×弾数×連射速度÷60（ショットガンは全弾命中時）、HS DPS＝DPS×HS倍率、1マガジン＝ダメージ×弾数×装弾数、撃ち切り＝装弾数÷（連射速度÷60）。リロード・距離減衰・命中率は考慮していません。
           </p>
-          <p>武器種はゲーム内の説明文から本サイトが分類したものです。「研究不可」はShipmentsのツリーに無いアイテム（入手方法は未確認）。</p>
+          <p>武器種はゲーム内の説明文から本サイトが分類したものです。「入手」列：研究＝Shipmentsで研究して購入、🛒＝街の店でも買える（店の買値）、📍＝強盗スポットで見つかる、🔀＝ランダム、✨＝特別な入手方法。行を開くと詳細。店の品ぞろえと買値は Rob Run Guide の Looty Bay マップデータ。「研究不可」はShipmentsのツリーに無いアイテム。</p>
         </div>
       </div>
     </div>
