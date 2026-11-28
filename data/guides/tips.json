@@ -3857,6 +3857,14 @@
         "steam-1123"
       ],
       "link": "/guides/jail-time"
+    },
+    {
+      "text": "コレクション「Special Collection」（要：特別コレクションの研究）の一例：神像（Deity Statue・$4,300）＋カーパフューム（Car Perfume・$2,560）＋レーサーキーチェーン（Racer Keychain・$2,200）の3つで、レアコレクションの木箱（$150,000）になる。神像は Looty Bay のアートギャラリーで見つかる。カーパフュームとレーサーキーチェーンは決まった場所がなく、金庫・戸棚などを探すと一定確率で出る。",
+      "sources": [
+        "rrg-catalog",
+        "rri-items"
+      ],
+      "link": "/collections"
     }
   ]
 }
