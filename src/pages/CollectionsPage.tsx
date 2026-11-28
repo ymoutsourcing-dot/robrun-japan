@@ -17,6 +17,10 @@ interface Ingredient {
   qty: number;
   sale: number | null;
   descEn?: string;
+  /** 本サイトの分類（アイテムIDの種類から） */
+  kindJa: string;
+  catalogEn: string;
+  catalogJa: string;
 }
 interface Obtain {
   shops?: { price: number; places: string[] }[];
@@ -63,10 +67,10 @@ function IngredientRow({ x }: { x: Ingredient }) {
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        className={`group flex w-full items-center gap-2 rounded px-1 py-0.5 text-left hover:bg-bg-hover ${open ? "bg-bg-hover" : ""}`}
+        className={`group flex w-full flex-wrap items-center gap-x-2 gap-y-0.5 rounded px-1 py-0.5 text-left hover:bg-bg-hover ${open ? "bg-bg-hover" : ""}`}
       >
         <Rarity r={x.rarity} />
-        <span className={`min-w-0 flex-1 truncate group-hover:text-neon ${open ? "text-neon" : ""}`}>
+        <span className={`min-w-0 flex-1 basis-[55%] truncate sm:basis-0 group-hover:text-neon ${open ? "text-neon" : ""}`}>
           {x.nameJa ? (
             <>
               {x.nameJa} <span className="font-mono text-[11px] text-gray-400">{x.nameEn}</span>
@@ -75,16 +79,19 @@ function IngredientRow({ x }: { x: Ingredient }) {
             <span className="font-mono">{x.nameEn}</span>
           )}
         </span>
-        <span className="font-mono">×{x.qty}</span>
-        <span className="w-16 text-right font-mono text-xs text-muted">{x.sale != null ? money(x.sale) : "未確認"}</span>
-        <ChevronDown size={13} className={`shrink-0 text-muted transition-transform ${open ? "rotate-180 text-neon" : ""}`} />
+        <span className="ml-auto flex shrink-0 items-center gap-2">
+          <span className="rounded bg-white/5 px-1.5 text-[11px] text-sky-200">{x.kindJa}</span>
+          <span className="font-mono">×{x.qty}</span>
+          <span className="w-16 text-right font-mono text-xs text-muted">{x.sale != null ? money(x.sale) : "未確認"}</span>
+          <ChevronDown size={13} className={`shrink-0 text-muted transition-transform ${open ? "rotate-180 text-neon" : ""}`} />
+        </span>
       </button>
       {open && (
         <div className="mb-1 ml-1 space-y-1 border-l-2 border-neon/60 bg-bg py-1.5 pl-2 pr-1 text-xs">
           {x.descEn && <p className="italic text-gray-300">“{x.descEn}”</p>}
           <p>
             売値（故買屋）：<span className="font-mono text-money">{x.sale != null ? money(x.sale) : "未確認"}</span>
-            <span className="text-muted">　ID: {x.id}</span>
+            <span className="text-muted">　種別：{x.kindJa}（ゲームのカテゴリー：{x.catalogJa} {x.catalogEn}）　ID: {x.id}</span>
           </p>
           {o.loot && (
             <p className="flex gap-1">
@@ -121,11 +128,11 @@ function Card({ c }: { c: Collection }) {
   const known = c.ingredients.every((x) => x.sale != null);
   const cost = c.ingredients.reduce((s, x) => s + (x.sale ?? 0) * x.qty, 0);
   return (
-    <li className="rounded-lg border border-line bg-bg-card p-3">
+    <li className="min-w-0 rounded-lg border border-line bg-bg-card p-3">
       <div className="mb-2 flex flex-wrap items-center gap-2">
         <Rarity r={c.crateRarity} />
         <span className="font-bold">{CRATE_JA[c.crateEn] ?? c.crateEn}</span>
-        <span className="font-mono text-[11px] text-gray-400">{c.crateEn}・{c.id}</span>
+        <span className="min-w-0 truncate font-mono text-[11px] text-gray-400">{c.crateEn}・{c.id}</span>
         <span className="ml-auto font-mono text-money">{money(c.crateValue)}</span>
       </div>
       {c.requires.length > 0 && (
@@ -163,7 +170,7 @@ export default function CollectionsPage() {
     return [...data.collections].sort((a, b) => Number(a.id.split("_")[1]) - Number(b.id.split("_")[1])).filter(
       (c) =>
         (crate === "all" || c.crateEn === crate) &&
-        (!s || c.ingredients.some((x) => x.nameEn.toLowerCase().includes(s) || (x.nameJa ?? "").includes(q.trim()) || obtainText(x.id).includes(q.trim()))),
+        (!s || c.ingredients.some((x) => x.nameEn.toLowerCase().includes(s) || x.kindJa.includes(q.trim()) || (x.nameJa ?? "").includes(q.trim()) || obtainText(x.id).includes(q.trim()))),
     );
   }, [q, crate]);
   const crates = [...new Set(data.collections.map((c) => c.crateEn))];
@@ -180,7 +187,7 @@ export default function CollectionsPage() {
               に指定の品物を集めて入れると、コレクション箱（積荷）になる。箱は材料をばらで売るよりずっと高い。
             </p>
             <p className="text-xs text-muted">
-              どのレシピが出るかは、空いているスロットと進行状況で決まる（ゲームデータの注記）。材料の行を押すと、説明文（英語原文）・売値・入手場所（強盗スポット／店／ランダム）が開く。日本語名がない品物は英語名のみ表示。売値は故買屋・悪名レベル1。
+              どのレシピが出るかは、空いているスロットと進行状況で決まる（ゲームデータの注記）。材料名の右の種別（美術品・宝飾品など）は本サイトがアイテムの種類で分けたもの。材料の行を押すと、説明文（英語原文）・売値・入手場所（強盗スポット／店／ランダム）が開く。日本語名がない品物は英語名のみ表示。売値は故買屋・悪名レベル1。
             </p>
             <a href={data.source.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-sky-300 hover:underline">
               出典：{data.source.name}（ゲームファイル由来・{data.source.retrievedAt}取得） <ExternalLink size={11} />
@@ -212,7 +219,7 @@ export default function CollectionsPage() {
       </div>
 
       <Section title={`レシピ（${list.length}件）`}>
-        <ul className="grid gap-3 md:grid-cols-2">
+        <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
           {list.map((c) => (
             <Card key={c.id} c={c} />
           ))}
