@@ -105,6 +105,7 @@ const armorColumns: SpecColumn<Armor>[] = [
   { key: "seg", label: "アーマーセグメント", get: (a) => a.segments, better: "high", bar: true },
   { key: "points", label: "アーマー値", get: (a) => a.armorPoints, better: "high", bar: true },
   { key: "dur", label: "耐久", get: (a) => a.durability, better: "high" },
+  { key: "perseg", label: "ゲージ単価", hint: "購入÷ゲージ", get: (a) => (a.purchaseCost != null && a.segments ? Math.round(a.purchaseCost / a.segments) : null), better: "low", derived: true, format: (a) => (a.purchaseCost != null && a.segments ? money(Math.round(a.purchaseCost / a.segments)) : <span className="text-muted">—</span>) },
   { key: "size", label: "サイズ", get: (a) => a.footprint, align: "center" },
   ...costColumns<Armor>(),
 ];
