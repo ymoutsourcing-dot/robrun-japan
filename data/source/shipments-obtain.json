@@ -1,0 +1,745 @@
+{
+ "_meta": {
+  "note": "Shipments（研究ツリー）のアイテムのうち、Looty Bay の店で売っている・強盗スポットで見つかるもの（Rob Run Guide の Looty Bay マップデータ）。",
+  "retrievedAt": "2026-11-28"
+ },
+ "items": {
+  "car_steering_rack_1": {
+   "shops": [
+    {
+     "price": 204000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_steering_rack_2": {
+   "shops": [
+    {
+     "price": 810000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_ecu_1": {
+   "shops": [
+    {
+     "price": 42000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_ecu_2": {
+   "shops": [
+    {
+     "price": 225000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_turbocharger_1": {
+   "shops": [
+    {
+     "price": 238500,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_turbocharger_2": {
+   "shops": [
+    {
+     "price": 714000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_engine_cooling_1": {
+   "shops": [
+    {
+     "price": 216000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_engine_cooling_2": {
+   "shops": [
+    {
+     "price": 810000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_inventory_1": {
+   "shops": [
+    {
+     "price": 3600,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_inventory_2": {
+   "shops": [
+    {
+     "price": 211500,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_cargo_1": {
+   "shops": [
+    {
+     "price": 259500,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "car_cargo_2": {
+   "shops": [
+    {
+     "price": 1050000,
+     "places": [
+      "building-21"
+     ]
+    }
+   ]
+  },
+  "action_camera_1_cumulative": {
+   "shops": [
+    {
+     "price": 45000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ],
+   "loot": [
+    "building-0",
+    "building-1",
+    "building-2",
+    "building-3",
+    "building-4",
+    "building-5",
+    "building-6",
+    "building-7",
+    "building-8",
+    "building-9",
+    "building-10",
+    "building-11",
+    "building-12",
+    "building-13",
+    "building-14",
+    "building-15",
+    "building-17",
+    "building-19",
+    "building-20",
+    "building-21",
+    "building-23",
+    "building-24",
+    "building-25",
+    "building-26",
+    "building-27",
+    "building-28"
+   ]
+  },
+  "tablet_1_cumulative": {
+   "shops": [
+    {
+     "price": 60000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ],
+   "loot": [
+    "building-0",
+    "building-1",
+    "building-2",
+    "building-3",
+    "building-4",
+    "building-5",
+    "building-6",
+    "building-8",
+    "building-9",
+    "building-10",
+    "building-11",
+    "building-12",
+    "building-13",
+    "building-14",
+    "building-15",
+    "building-17",
+    "building-20",
+    "building-21",
+    "building-23",
+    "building-24",
+    "building-25",
+    "building-27",
+    "building-28"
+   ]
+  },
+  "usb_1_cumulative": {
+   "shops": [
+    {
+     "price": 150000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ],
+   "loot": [
+    "building-1",
+    "building-3",
+    "building-5",
+    "building-6",
+    "building-8",
+    "building-9",
+    "building-10",
+    "building-13",
+    "building-14",
+    "building-17",
+    "building-20",
+    "building-21",
+    "building-23",
+    "building-27",
+    "building-28"
+   ]
+  },
+  "lockpick_1": {
+   "shops": [
+    {
+     "price": 297,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "dp9_m1": {
+   "shops": [
+    {
+     "price": 900,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "dp9_m2": {
+   "loot": [
+    "building-14"
+   ]
+  },
+  "lbr44_m1": {
+   "shops": [
+    {
+     "price": 60000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "vulture50_m1": {
+   "shops": [
+    {
+     "price": 150000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "harris500_m1": {
+   "shops": [
+    {
+     "price": 10500,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "ordr12_m1": {
+   "shops": [
+    {
+     "price": 84000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "tag12k_m1": {
+   "shops": [
+    {
+     "price": 330000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "mc10_m1": {
+   "shops": [
+    {
+     "price": 10500,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "jp7_m1": {
+   "shops": [
+    {
+     "price": 87000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "apscalar_m1": {
+   "shops": [
+    {
+     "price": 345000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "kl545_m1": {
+   "shops": [
+    {
+     "price": 18000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "rc556_m1": {
+   "shops": [
+    {
+     "price": 96000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "rc556_m3": {
+   "loot": [
+    "building-9",
+    "building-16",
+    "building-27"
+   ]
+  },
+  "srreaper_m1": {
+   "shops": [
+    {
+     "price": 360000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "backpack_2": {
+   "shops": [
+    {
+     "price": 15000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "backpack_3": {
+   "shops": [
+    {
+     "price": 45000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "backpack_4": {
+   "shops": [
+    {
+     "price": 120000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "flash_grenade_1": {
+   "shops": [
+    {
+     "price": 12000,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "smoke_grenade_1": {
+   "shops": [
+    {
+     "price": 15120,
+     "places": [
+      "building-9",
+      "building-27"
+     ]
+    }
+   ]
+  },
+  "vest1_m1": {
+   "shops": [
+    {
+     "price": 12000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "vest2_m1": {
+   "shops": [
+    {
+     "price": 45000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "vest3_m1": {
+   "shops": [
+    {
+     "price": 210000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "vest4_m1": {
+   "shops": [
+    {
+     "price": 420000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "armor_plate_1": {
+   "shops": [
+    {
+     "price": 3000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "armor_plate_2": {
+   "shops": [
+    {
+     "price": 15000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "belt_1": {
+   "shops": [
+    {
+     "price": 750,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "belt_2": {
+   "shops": [
+    {
+     "price": 3600,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "belt_3": {
+   "shops": [
+    {
+     "price": 8100,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "belt_4": {
+   "shops": [
+    {
+     "price": 36000,
+     "places": [
+      "building-8",
+      "building-28"
+     ]
+    }
+   ]
+  },
+  "afak_1": {
+   "shops": [
+    {
+     "price": 1500,
+     "places": [
+      "building-10",
+      "building-23"
+     ]
+    }
+   ]
+  },
+  "painkiller_1": {
+   "shops": [
+    {
+     "price": 1500,
+     "places": [
+      "building-10",
+      "building-23"
+     ]
+    }
+   ],
+   "loot": [
+    "building-10",
+    "building-23"
+   ]
+  },
+  "painkiller_2": {
+   "shops": [
+    {
+     "price": 4800,
+     "places": [
+      "building-10",
+      "building-23"
+     ]
+    }
+   ]
+  },
+  "injector_1": {
+   "shops": [
+    {
+     "price": 6000,
+     "places": [
+      "building-10",
+      "building-23"
+     ]
+    }
+   ]
+  },
+  "injector_2": {
+   "shops": [
+    {
+     "price": 18000,
+     "places": [
+      "building-10",
+      "building-23"
+     ]
+    }
+   ]
+  },
+  "defense_module_1": {
+   "shops": [
+    {
+     "price": 60000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ]
+  },
+  "defense_module_2": {
+   "shops": [
+    {
+     "price": 300000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ]
+  },
+  "defense_module_3": {
+   "shops": [
+    {
+     "price": 750000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ]
+  },
+  "clan_alarm_1": {
+   "shops": [
+    {
+     "price": 600000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ]
+  },
+  "location_alarm_1": {
+   "shops": [
+    {
+     "price": 90000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ]
+  },
+  "personal_alarm_1": {
+   "shops": [
+    {
+     "price": 180000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ]
+  },
+  "action_camera_2_cumulative": {
+   "shops": [
+    {
+     "price": 90000,
+     "places": [
+      "building-11",
+      "building-19"
+     ]
+    }
+   ],
+   "loot": [
+    "building-0",
+    "building-1",
+    "building-2",
+    "building-3",
+    "building-4",
+    "building-5",
+    "building-6",
+    "building-7",
+    "building-8",
+    "building-9",
+    "building-10",
+    "building-11",
+    "building-12",
+    "building-13",
+    "building-14",
+    "building-15",
+    "building-17",
+    "building-19",
+    "building-20",
+    "building-21",
+    "building-23",
+    "building-24",
+    "building-25",
+    "building-26",
+    "building-27",
+    "building-28"
+   ]
+  },
+  "action_camera_3_cumulative": {
+   "loot": [
+    "building-0",
+    "building-1",
+    "building-2",
+    "building-3",
+    "building-4",
+    "building-5",
+    "building-6",
+    "building-7",
+    "building-8",
+    "building-9",
+    "building-10",
+    "building-11",
+    "building-12",
+    "building-13",
+    "building-14",
+    "building-15",
+    "building-17",
+    "building-19",
+    "building-20",
+    "building-21",
+    "building-23",
+    "building-24",
+    "building-25",
+    "building-26",
+    "building-27",
+    "building-28"
+   ]
+  }
+ }
+}

@@ -1,5 +1,8 @@
-import { Fragment, useMemo, useState } from "react";
-import { Search, X, CheckCircle2, Circle, ChevronDown } from "lucide-react";
+import { Fragment, lazy, Suspense, useMemo, useState } from "react";
+import { useSearchParams } from "react-router-dom";
+import { Search, X, CheckCircle2, Circle, ChevronDown, ShoppingCart } from "lucide-react";
+import { lootItems, shipmentObtain } from "../components/ObtainInfo";
+const LootTable = lazy(() => import("../components/LootTable"));
 import type { CategoryId, ShipmentItem } from "../types/shipment";
 import { categories, categoryName, descendantCount, displayNameEn, displayNameJa, items, matchesQuery } from "../lib/data";
 import { money, RARITY_JA } from "../lib/format";
@@ -13,7 +16,9 @@ const TAGS = ["金策", "PvP", "拠点", "車両改造", "収納", "防衛"];
 const RARITIES = Object.keys(RARITY_JA);
 
 export default function ItemsPage() {
-  useDocumentTitle("アイテムデータベース", "ROB RUN の Shipments アイテムを日本語・英語で検索。研究費・購入価格・売却価格・性能を一覧比較。");
+  useDocumentTitle("アイテムデータベース", "ROB RUN の Shipments アイテムと、強盗で拾う品・店で買える品を日本語・英語で検索。種別・入手場所・売値・研究費・性能を一覧比較。");
+  const [params, setParams] = useSearchParams();
+  const tab = params.get("tab") === "loot" ? "loot" : "research";
   const [q, setQ] = useState("");
   const [cat, setCat] = useState<CategoryId | "all">("all");
   const [level, setLevel] = useState<"all" | "none" | "1" | "2" | "3">("all");
@@ -65,7 +70,31 @@ export default function ItemsPage() {
   return (
     <div className="mx-auto max-w-6xl px-3 py-4 sm:px-4">
       <h1 className="mb-1 text-2xl font-bold">アイテムデータベース</h1>
-      <p className="mb-4 text-sm text-muted">Shipments で解放できる全 {items.length} 項目を検索できます。</p>
+      <div className="mb-3 flex gap-1 border-b border-line" role="tablist">
+        {(
+          [
+            ["research", `研究ツリーのアイテム（${items.length}）`],
+            ["loot", `拾える品・売り物（${lootItems.length}）`],
+          ] as const
+        ).map(([k, label]) => (
+          <button
+            key={k}
+            role="tab"
+            aria-selected={tab === k}
+            onClick={() => setParams(k === "loot" ? { tab: "loot" } : {}, { replace: true })}
+            className={`-mb-px rounded-t-md border px-3 py-1.5 text-sm ${tab === k ? "border-line border-b-bg bg-bg font-bold text-neon" : "border-transparent text-muted hover:text-white"}`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+      {tab === "loot" ? (
+        <Suspense fallback={<p className="text-sm text-muted">読み込み中…</p>}>
+          <LootTable />
+        </Suspense>
+      ) : (
+      <>
+      <p className="mb-4 text-sm text-muted">Shipments で解放できる全 {items.length} 項目。研究して購入するのが基本で、<ShoppingCart size={12} className="inline text-sky-300" /> の付いたものは街の店でも買えます。</p>
 
       <div className="mb-3 grid gap-2 rounded-xl border border-line bg-bg-panel p-3 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative sm:col-span-2">
@@ -167,7 +196,10 @@ export default function ItemsPage() {
                     <button type="button" onClick={() => toggleOpen(it.id)} aria-expanded={isOpen} className="group flex w-full items-center gap-2 text-left">
                       <ItemIcon item={it} size={16} />
                       <span className="min-w-0">
-                        <span className={`block font-bold group-hover:text-neon ${done ? "text-neon" : ""}`}>{displayNameJa(it)}</span>
+                        <span className={`block font-bold group-hover:text-neon ${done ? "text-neon" : ""}`}>
+                          {displayNameJa(it)}
+                          {shipmentObtain[it.id]?.shops && <ShoppingCart size={12} className="ml-1 inline text-sky-300" aria-label="店でも買える" />}
+                        </span>
                         <span className="block font-mono text-[11px] text-gray-300">{displayNameEn(it)}</span>
                         <span className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs md:hidden">
                           <span className="font-mono text-money">{money(it.researchCost)}</span>
@@ -209,6 +241,8 @@ export default function ItemsPage() {
         </table>
         {list.length === 0 && <p className="p-6 text-center text-muted">条件に一致するアイテムがありません。</p>}
       </div>
+      </>
+      )}
     </div>
   );
 }

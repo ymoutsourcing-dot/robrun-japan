@@ -1,9 +1,8 @@
 import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ChevronDown, ExternalLink, Info, MapPin, Search, ShoppingCart, Shuffle } from "lucide-react";
+import { ChevronDown, ExternalLink, Info, Search } from "lucide-react";
 import json from "../../data/source/collections.source.json";
-import obtainJson from "../../data/source/collections.obtain.json";
-import { tipsData } from "../lib/tips";
+import { lootById, ObtainLines, obtainText as obtainTextOf } from "../components/ObtainInfo";
 import { money, RARITY_COLOR, RARITY_JA } from "../lib/format";
 import { displayNameJa, getItem } from "../lib/data";
 import { Section } from "../components/ui";
@@ -22,11 +21,7 @@ interface Ingredient {
   catalogEn: string;
   catalogJa: string;
 }
-interface Obtain {
-  shops?: { price: number; places: string[] }[];
-  loot?: string[];
-  random?: boolean;
-}
+
 interface Collection {
   id: string;
   crateId: string;
@@ -38,14 +33,7 @@ interface Collection {
 }
 
 const data = json as unknown as { source: { name: string; url: string; retrievedAt: string }; collections: Collection[] };
-const OBTAIN = (obtainJson as unknown as { items: Record<string, Obtain> }).items;
-const PLACE_JA = new Map(tipsData.locations.map((l) => [l.rrgId, l.nameJa]));
-const placeJa = (id: string) => PLACE_JA.get(id) ?? id;
-/** 検索用：材料の入手場所の名前 */
-const obtainText = (id: string) => {
-  const o = OBTAIN[id] ?? {};
-  return [...(o.loot ?? []), ...(o.shops ?? []).flatMap((s) => s.places)].map(placeJa).join(" ");
-};
+const obtainText = (id: string) => obtainTextOf(lootById.get(id)?.obtain);
 const cap = (r: string) => r.charAt(0).toUpperCase() + r.slice(1);
 const CRATE_JA: Record<string, string> = {
   "Collection Crate": "コレクションの木箱",
@@ -60,7 +48,7 @@ function Rarity({ r }: { r: string }) {
 
 function IngredientRow({ x }: { x: Ingredient }) {
   const [open, setOpen] = useState(false);
-  const o = OBTAIN[x.id] ?? {};
+  const o = lootById.get(x.id)?.obtain;
   return (
     <li>
       <button
@@ -91,33 +79,10 @@ function IngredientRow({ x }: { x: Ingredient }) {
           {x.descEn && <p className="italic text-gray-300">“{x.descEn}”</p>}
           <p>
             売値（故買屋）：<span className="font-mono text-money">{x.sale != null ? money(x.sale) : "未確認"}</span>
-            <span className="text-muted">　種別：{x.kindJa}（ゲームのカテゴリー：{x.catalogJa} {x.catalogEn}）　ID: {x.id}</span>
+            <span className="ml-3 text-muted">種別：{x.kindJa}（ゲームのカテゴリー：{x.catalogJa} {x.catalogEn}）　ID: {x.id}</span>
           </p>
-          {o.loot && (
-            <p className="flex gap-1">
-              <MapPin size={13} className="mt-0.5 shrink-0 text-neon" />
-              <span>
-                見つかる強盗スポット：{o.loot.map(placeJa).join("、")}{" "}
-                <Link to="/guides/map-looty-bay" className="text-sky-300 underline">地図</Link>
-              </span>
-            </p>
-          )}
-          {o.shops?.map((sh) => (
-            <p key={sh.price} className="flex gap-1">
-              <ShoppingCart size={13} className="mt-0.5 shrink-0 text-sky-300" />
-              <span>
-                店で買える：{sh.places.map(placeJa).join("、")}　<span className="font-mono text-money">{money(sh.price)}</span>
-                <span className="text-muted">（マスク着用中は断られることがある）</span>
-              </span>
-            </p>
-          ))}
-          {o.random && (
-            <p className="flex gap-1">
-              <Shuffle size={13} className="mt-0.5 shrink-0 text-yellow-300" />
-              <span>決まった場所なし：マップのあちこちの金庫・戸棚などを探すと一定確率で出る。</span>
-            </p>
-          )}
-          {!o.loot && !o.shops && !o.random && <p className="text-muted">入手場所は未確認。</p>}
+          <ObtainLines o={o} />
+
         </div>
       )}
     </li>

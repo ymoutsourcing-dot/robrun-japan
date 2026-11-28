@@ -9,9 +9,10 @@ import { tipsData } from "./tips";
 import { equipment } from "./equipment";
 import cargoJson from "../../data/source/cargo.source.json";
 import collectionsJson from "../../data/source/collections.source.json";
+import lootJson from "../../data/source/loot-items.json";
 
-export type SearchKind = "研究" | "攻略" | "道具" | "小ネタ" | "積荷" | "コレクション" | "装備" | "ページ";
-export const KIND_ORDER: SearchKind[] = ["ページ", "研究", "装備", "道具", "積荷", "コレクション", "小ネタ", "攻略"];
+export type SearchKind = "アイテム" | "研究" | "攻略" | "道具" | "小ネタ" | "積荷" | "コレクション" | "装備" | "ページ";
+export const KIND_ORDER: SearchKind[] = ["ページ", "研究", "アイテム", "装備", "道具", "積荷", "コレクション", "小ネタ", "攻略"];
 
 export interface SearchDoc {
   kind: SearchKind;
@@ -69,6 +70,9 @@ function build(): { doc: SearchDoc; key: string }[] {
 
   for (const c of (cargoJson as { items: { id: string; nameJa: string; nameEn: string }[] }).items)
     docs.push({ kind: "積荷", title: c.nameJa, sub: c.nameEn, text: c.id, to: "/cargo" });
+
+  for (const it of (lootJson as unknown as { items: { id: string; nameJa: string | null; nameEn: string; kindJa: string; descEn: string | null }[] }).items)
+    docs.push({ kind: "アイテム", title: it.nameJa ?? it.nameEn, sub: `${it.nameJa ? `${it.nameEn}・` : ""}${it.kindJa}・拾える品`, text: `${it.id} ${it.descEn ?? ""}`, to: `/items?tab=loot&q=${encodeURIComponent(it.nameEn)}` });
 
   const seen = new Set<string>();
   for (const c of (collectionsJson as unknown as { collections: { ingredients: { id: string; nameEn: string; nameJa: string | null }[] }[] }).collections)

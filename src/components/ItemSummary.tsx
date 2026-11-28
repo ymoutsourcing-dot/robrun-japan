@@ -6,6 +6,7 @@ import { money, settlementLevel } from "../lib/format";
 import { useProgress } from "../store/progress";
 import { ProgressToggles, RarityBadge, StatusBadge } from "./ui";
 import { ItemUsageSummary, PurchasePrice } from "./ItemUsage";
+import { ObtainLines, shipmentObtain } from "./ObtainInfo";
 
 /** 一覧の行の中で開く、アイテムの要約（アコーディオンの中身） */
 export function ItemSummary({ item }: { item: ShipmentItem }) {
@@ -24,6 +25,13 @@ export function ItemSummary({ item }: { item: ShipmentItem }) {
           {item.descriptionEn}
         </p>
         <ItemUsageSummary item={item} />
+        <div className="space-y-1 rounded-md border border-line/60 p-2 text-xs">
+          <p className="font-bold text-neon">入手方法</p>
+          <p>
+            Shipments で研究（{money(item.researchCost)}）して購入{item.purchaseCost != null ? `（${money(item.purchaseCost)}）` : ""}。
+          </p>
+          <ObtainLines o={shipmentObtain[item.id]} emptyText={null} />
+        </div>
         <ProgressToggles id={item.id} compact />
         {item.stats.length > 0 && (
           <dl className="grid grid-cols-2 gap-x-4 gap-y-0.5 text-xs sm:grid-cols-3">

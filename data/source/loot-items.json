@@ -1,0 +1,4233 @@
+{
+ "_meta": {
+  "note": "拾える品・売り物の一覧。名前・説明文・レアリティ・カテゴリーはゲームファイル由来（Rob Run Guide）。売値（故買屋・悪名レベル1）と「決まった場所なし」は robrun.info の各アイテムページ。強盗スポット・店の品ぞろえと買値は Rob Run Guide の Looty Bay マップデータ。種別（kindJa）は本サイトがアイテムIDの種類で分けたもの。",
+  "retrievedAt": "2026-11-28"
+ },
+ "items": [
+  {
+   "id": "rifle_ammo_1",
+   "nameEn": "Assault Rifle Ammo",
+   "nameJa": "アサルトライフルの弾",
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "弾薬",
+   "sale": null,
+   "descEn": "Medium-caliber ammo.",
+   "obtain": {
+    "loot": [
+     "building-9",
+     "building-27"
+    ],
+    "shops": [
+     {
+      "price": 6480,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mp_ammo_1",
+   "nameEn": "SMG Ammo",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "弾薬",
+   "sale": null,
+   "descEn": "High-velocity ammo.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 5400,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pistol_ammo_1",
+   "nameEn": "Pistol Ammo",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "弾薬",
+   "sale": null,
+   "descEn": "Small-caliber ammo.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 360,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "shotgun_ammo_1",
+   "nameEn": "Shotgun Ammo",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "弾薬",
+   "sale": null,
+   "descEn": "Shotgun shells.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 900,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone_1",
+   "nameEn": "G-FLOW Smartphone",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 156,
+   "descEn": "A trendy brick phone for so-called creatives. The camera's good, but the battery's a piece of junk.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1170,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone_2",
+   "nameEn": "D-MAX Smartphone",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 190,
+   "descEn": "Every other person has a phone like this. A stolen one would be dirt cheap.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1425,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone_3",
+   "nameEn": "P-Verse Smartphone",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 3486,
+   "descEn": "A real workhorse. The battery holds a charge for so long, it'll probably wait for me to get out of jail.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "phone_4",
+   "nameEn": "Flip Ring Smartphone",
+   "nameJa": "Flip Ring スマートフォン",
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 2696,
+   "descEn": "Bends in half. Gimmicky technology for the sake of flexing. The screen will crack if you look at it wrong.",
+   "obtain": {
+    "loot": [
+     "building-11",
+     "building-19"
+    ]
+   }
+  },
+  {
+   "id": "earrings_1",
+   "nameEn": "GUDDI Earrings",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 276,
+   "descEn": "Vintage gold. They look like something your grandmother would leave you as an inheritance. Weigh quite a bit too.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2070,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "earrings_2",
+   "nameEn": "AMINA Earrings",
+   "nameJa": "AMINA のイヤリング",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 33840,
+   "descEn": "These stones are worth more than my life. Let's hope I'll make it to the fence alive.",
+   "obtain": {
+    "loot": [
+     "building-5",
+     "building-7",
+     "building-26"
+    ]
+   }
+  },
+  {
+   "id": "earrings_3",
+   "nameEn": "SUGI Earrings",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 390,
+   "descEn": "Sharp angles and geometry. Fashionable, and most importantly, the gold is of good quality.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2925,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "earrings_4",
+   "nameEn": "MAFFI Earrings",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 398,
+   "descEn": "Exquisite craftsmanship. The design makes them expensive to buy at the store, but I will have to sell them by scrap weight. What a shame.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2985,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "earrings_5",
+   "nameEn": "CHIPARDI Earrings",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 6200,
+   "descEn": "Look like hairpins, but they're, in fact, platinum. The white stones are cold to the touch.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "earrings_6",
+   "nameEn": "MEKASSI Earrings",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 5790,
+   "descEn": "Two white sparks at the tips. Not crown jewels, but worth a pretty penny.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "watch_1",
+   "nameEn": "PEGIUET Watch",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 352,
+   "descEn": "Simple strap, reliable mechanism. Swiss precision for those who value their time.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2640,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "watch_2",
+   "nameEn": "CONSTERAN Watch",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 276,
+   "descEn": "A steel brick for your wrist. If the watch breaks, you can use it as a blunt weapon.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2070,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "watch_3",
+   "nameEn": "PARDIN Watch",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 366,
+   "descEn": "Made of some curious alloy. Lightweight, feels kind of strange. Lovers of the exotic will appreciate it.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2745,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "watch_4",
+   "nameEn": "NURDAN Watch",
+   "nameJa": "NURDAN の腕時計",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 5688,
+   "descEn": "An expensive skeleton watch. All the gears are visible. It's mesmerizing to watch them spin.",
+   "obtain": {
+    "loot": [
+     "building-7",
+     "building-26"
+    ]
+   }
+  },
+  {
+   "id": "watch_5",
+   "nameEn": "POLEX Watch",
+   "nameJa": "POLEX の腕時計",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 32842,
+   "descEn": "You can't just buy a watch like this, they are passed down through generations... or stolen from someone too careless.",
+   "obtain": {
+    "loot": [
+     "building-5"
+    ]
+   }
+  },
+  {
+   "id": "watch_6",
+   "nameEn": "PENARAI Watch",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 5232,
+   "descEn": "Rose gold. Looks flashy. Weighs a lot, though. Fences love this sort of thing.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "ring_1",
+   "nameEn": "ALON GIA Ring",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 258,
+   "descEn": "A simple silver ring with a green stone. Subtle yet easily turned into cash.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1935,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ring_2",
+   "nameEn": "AMINA Ring",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 344,
+   "descEn": "A boring ring. It's the kind you usually take off during a divorce proceeding or a robbery.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2580,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ring_3",
+   "nameEn": "GUDDI Ring",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 4828,
+   "descEn": "A massive ring. Could knock someone's teeth out with it. The stone looks expensive.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "ring_4",
+   "nameEn": "SUGI Ring",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 398,
+   "descEn": "A chain for your finger. Looks strange, but it's golden and weighs quite a bit.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2985,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ring_5",
+   "nameEn": "MAFFI Ring",
+   "nameJa": "MAFFI の指輪",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 5078,
+   "descEn": "An animalistic grin made of gold. For those who want to appear dangerous.",
+   "obtain": {
+    "loot": [
+     "building-7",
+     "building-26"
+    ]
+   }
+  },
+  {
+   "id": "necklace_1",
+   "nameEn": "ALON GIA Necklace",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 422,
+   "descEn": "A silver thread with pearls on it. Fragile. The pearls scratch easily, so handle with care.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3165,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "necklace_2",
+   "nameEn": "GUDDI Necklace",
+   "nameJa": "GUDDI のネックレス",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 342,
+   "descEn": "Has a Greek ornament on it. Heavy. Looks like a museum piece. Hope it's not costume jewelry.",
+   "obtain": {
+    "loot": [
+     "building-7",
+     "building-26"
+    ],
+    "shops": [
+     {
+      "price": 2565,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "necklace_3",
+   "nameEn": "MAFFI Necklace",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 4620,
+   "descEn": "A niche item, but it will quickly find its buyer.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "necklace_4",
+   "nameEn": "REFIER Necklace",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 5180,
+   "descEn": "The stones are actually very small, but if you don't look too closely, it will pass for a treasure.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "necklace_5",
+   "nameEn": "CHIPARDI Necklace",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 306,
+   "descEn": "A blue noose. It has so many sapphires it will weigh down your neck.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2295,
+      "places": [
+       "building-5",
+       "building-7",
+       "building-26"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "necklace_6",
+   "nameEn": "PENARAI Necklace",
+   "nameJa": "PENARAI のネックレス",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 30134,
+   "descEn": "The diamonds are dazzling. I could buy half the city with a necklace like this.",
+   "obtain": {
+    "loot": [
+     "building-5"
+    ]
+   }
+  },
+  {
+   "id": "laptop_1",
+   "nameEn": "AIR-P Laptop",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 380,
+   "descEn": "Thin and lightweight. The most popular laptop in coffee shops. Will be easy to sell.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2850,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "laptop_2",
+   "nameEn": "UTAB Laptop",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 380,
+   "descEn": "A tablet that desperately wants to be a laptop. A fragile toy for office clerks.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2850,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "laptop_3",
+   "nameEn": "HUBRID Laptop",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 6436,
+   "descEn": "Can't tell whether it's a tablet or a laptop. A weird hybrid, but the screen looks nice.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 48270,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "laptop_4",
+   "nameEn": "PD STATION Laptop",
+   "nameJa": "PD STATION ノートPC",
+   "rarity": "legendary",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 29556,
+   "descEn": "Heavy, armored, encrypted. Can be sold, but not hacked.",
+   "obtain": {
+    "loot": [
+     "building-11",
+     "building-19"
+    ]
+   }
+  },
+  {
+   "id": "laptop_5",
+   "nameEn": "MSR PRO Laptop",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 204256,
+   "descEn": "Glows like a Christmas tree. Powerful, heavy, expensive.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "laptop_6",
+   "nameEn": "SUS VILO Laptop",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 6896,
+   "descEn": "Has a stylish case. Looks powerful and fast. Hope the data can be erased quickly too.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "console_1",
+   "nameEn": "Key-Ten-Do Console",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 470,
+   "descEn": "A portable time killer. Great for staying awake during a long stakeout.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3525,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "console_2",
+   "nameEn": "X-STATION Console",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 260,
+   "descEn": "Has a stylish white case. It glows too brightly in the dark, though, which is bad news for a thief.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1950,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "console_3",
+   "nameEn": "ZTX Console",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 5980,
+   "descEn": "New generation. It's a scarce item, which is why gamers would sell their souls to the devil for it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "console_4",
+   "nameEn": "G-Cube Console",
+   "nameJa": "G-Cube ゲーム機",
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 9956,
+   "descEn": "Limited edition. A gold mine for scalpers.",
+   "obtain": {
+    "loot": [
+     "building-11",
+     "building-19"
+    ]
+   }
+  },
+  {
+   "id": "alcohol_1",
+   "nameEn": "Black Pirate Bottle",
+   "nameJa": "ブラックパイレーツのボトル",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 306,
+   "descEn": "Booze for those who have nothing to lose.",
+   "obtain": {
+    "loot": [
+     "building-6",
+     "building-15",
+     "building-20",
+     "building-21",
+     "building-24",
+     "building-25"
+    ],
+    "shops": [
+     {
+      "price": 2295,
+      "places": [
+       "building-6",
+       "building-12",
+       "building-13",
+       "building-14",
+       "building-15",
+       "building-20",
+       "building-21",
+       "building-24",
+       "building-25"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "alcohol_2",
+   "nameEn": "Krystal Light Bottle",
+   "nameJa": "クリスタルライトのボトル",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 4590,
+   "descEn": "Tastes like water, but the price is high.",
+   "obtain": {
+    "loot": [
+     "building-6",
+     "building-15",
+     "building-20",
+     "building-24",
+     "building-25"
+    ]
+   }
+  },
+  {
+   "id": "alcohol_3",
+   "nameEn": "Diamond Breeze Bottle",
+   "nameJa": "ダイヤモンドブリーズのボトル",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 330,
+   "descEn": "The bottle looks more expensive than its contents.",
+   "obtain": {
+    "loot": [
+     "building-6",
+     "building-15",
+     "building-20",
+     "building-24",
+     "building-25"
+    ]
+   }
+  },
+  {
+   "id": "alcohol_4",
+   "nameEn": "Happy Forester Bottle",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 290,
+   "descEn": "When you only have loose change in your pockets, but you need to switch your mind off, and fast.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_5",
+   "nameEn": "Golden Jaguar Bottle",
+   "nameJa": "ゴールデンジャガーのボトル",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 27700,
+   "descEn": "Opening it would be a waste. The bottle will fetch a higher price from collectors if it remains unopened.",
+   "obtain": {
+    "loot": [
+     "building-6",
+     "building-14",
+     "building-15",
+     "building-20",
+     "building-24",
+     "building-25"
+    ]
+   }
+  },
+  {
+   "id": "alcohol_6",
+   "nameEn": "Eclipse Bottle",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 5116,
+   "descEn": "Smells like oak and big money.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_7",
+   "nameEn": "Fine Wine Bottle",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 312,
+   "descEn": "The wine is cheap, but the label feigns luxury.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2340,
+      "places": [
+       "building-6",
+       "building-12",
+       "building-13",
+       "building-14",
+       "building-15",
+       "building-20",
+       "building-21",
+       "building-24",
+       "building-25"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "alcohol_8",
+   "nameEn": "Severka Bottle",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 344,
+   "descEn": "Harsh rotgut for the poor. The fence will only give loose change for it.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2580,
+      "places": [
+       "building-6",
+       "building-12",
+       "building-13",
+       "building-14",
+       "building-15",
+       "building-20",
+       "building-21",
+       "building-24",
+       "building-25"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "alcohol_9",
+   "nameEn": "Omega Bottle",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 316,
+   "descEn": "Cheap rotgut. I take it only if there's space left in my bag.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2370,
+      "places": [
+       "building-6",
+       "building-12",
+       "building-13",
+       "building-14",
+       "building-15",
+       "building-20",
+       "building-21",
+       "building-24",
+       "building-25"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "alcohol_10",
+   "nameEn": "Old Pocket Bottle",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 4760,
+   "descEn": "Burns your throat, but the fence will like it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_11",
+   "nameEn": "Rosefield Bottle",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 5360,
+   "descEn": "Looks expensive, smells pleasant. Fences buy it just for the pretty label.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_12",
+   "nameEn": "Krystal Authority Bottle",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 23960,
+   "descEn": "A top-shelf bar classic. Sells fast and brings easy money.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_13",
+   "nameEn": "Amber Shift Bottle",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 27140,
+   "descEn": "Elite booze. It's stored for years until someone shows up with a bag.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_14",
+   "nameEn": "Velvet Dynasty Bottle",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 26160,
+   "descEn": "Century-old aging and an elegant bottle. Liquid gold for rich collectors.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "alcohol_15",
+   "nameEn": "King’s Reserve Bottle",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 200000,
+   "descEn": "A rarity from a private collection. The fence would open his safe for a bottle like this without asking any questions.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cigar_1",
+   "nameEn": "Lucky Shot Cigarettes",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "たばこ",
+   "sale": 190,
+   "descEn": "Rough on the throat like sandpaper. The choice for those who can't afford decent tobacco.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1425,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "cigar_2",
+   "nameEn": "Old Huba Cigars",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "たばこ",
+   "sale": 5670,
+   "descEn": "Greasy, smelly, expensive. They reek of power and corruption.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cigar_3",
+   "nameEn": "KeKe Cigarettes",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "たばこ",
+   "sale": 230,
+   "descEn": "It's not exactly a cheap habit. It's a good thing you can sell them for good money.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "toaster_1",
+   "nameEn": "Goodhouse Toaster",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 198,
+   "descEn": "Made of cheap plastic. The toast pops out prematurely. Dirt cheap.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "comics_1",
+   "nameEn": "HELGRIM Comic Book",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 350,
+   "descEn": "Pictures of wussies in tights. Kind of lame, but the first edition costs serious money.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2625,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "comics_2",
+   "nameEn": "TADASHI Comic Book",
+   "nameJa": "TADASHI のコミック",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 466,
+   "descEn": "A ninja comic book. Geeks' favorite pulp fiction.",
+   "obtain": {
+    "loot": [
+     "building-1"
+    ],
+    "shops": [
+     {
+      "price": 3495,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "comics_3",
+   "nameEn": "DIGITAL SOUL Comic Book",
+   "nameJa": "DIGITAL SOUL のコミック",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 5106,
+   "descEn": "A story about robots with souls. Now that I think about it, I've met ATMs more humane than some people.",
+   "obtain": {
+    "loot": [
+     "building-0",
+     "building-2",
+     "building-3",
+     "building-4"
+    ]
+   }
+  },
+  {
+   "id": "comics_4",
+   "nameEn": "KAIRO Comic Book",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 6690,
+   "descEn": "A social drama in the form of a comic book. Depressing, but collectors pay good money for that.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "comics_5",
+   "nameEn": "MASK Comic Book",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 30180,
+   "descEn": "A rare issue. Still sealed. If I open it to read, the price will drop by half.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "hairdryer_1",
+   "nameEn": "SuperDryer Hairdryer",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 3700,
+   "descEn": "It takes talent to sell hot air for such a pile of cash.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "graphics_card_1",
+   "nameEn": "HD X900 Graphics Card",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 590,
+   "descEn": "Buzzes like a helicopter and costs an arm and a leg. Crypto miners will jump at it like rabid dogs.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 4425,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "graphics_card_2",
+   "nameEn": "RG 7700 Graphics Card",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 7110,
+   "descEn": "Looks like a starship part. A gamer's dream, stolen by me.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "headphones_1",
+   "nameEn": "AIRHEADS Headphones",
+   "nameJa": "AIRHEADS ヘッドホン",
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 230,
+   "descEn": "Earbuds from a popular brand. The sound isn't great, but the logo is visible from a distance.",
+   "obtain": {
+    "loot": [
+     "building-11",
+     "building-19"
+    ],
+    "shops": [
+     {
+      "price": 1725,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "headphones_2",
+   "nameEn": "MS MIC Headphones",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 346,
+   "descEn": "A microphone, LED, a cheap plastic body. Some people like it.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2595,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "headphones_3",
+   "nameEn": "DS MAX Headphones",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 6916,
+   "descEn": "A huge headset. Cancels the noise of the police siren. Looks expensive.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "headphones_4",
+   "nameEn": "OMEGA Headphones",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 6264,
+   "descEn": "They fit so comfortably, I don't even want to take them off and sell them... but I have to.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "headphones_5",
+   "nameEn": "Beat Head Headphones",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 34716,
+   "descEn": "A premium class device. The leather is softer than our officer’s temper.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "camera_1",
+   "nameEn": "EOS 900 Camera",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 156,
+   "descEn": "Takes worse pictures than an old phone. It's only good as a beer coaster.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1170,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "camera_2",
+   "nameEn": "ISE S770 Camera",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 210,
+   "descEn": "A regular point-and-shoot. Made of cheap plastic, but it'll do for blackmailing.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1575,
+      "places": [
+       "building-11",
+       "building-19"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "camera_3",
+   "nameEn": "CIRCUM 360 Camera",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 2496,
+   "descEn": "Sees everything. Perfect for filming your arrest in 4K.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "jewelry_pouch_1",
+   "nameEn": "Costume Jewelry",
+   "nameJa": "模造アクセサリー",
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 150,
+   "descEn": "Shiny glass bits. Seem like the real deal at first glance, but turn out to be a cheap imitation if you look closer.",
+   "obtain": {
+    "loot": [
+     "building-5",
+     "building-7",
+     "building-26"
+    ]
+   }
+  },
+  {
+   "id": "picture_fake_1",
+   "nameEn": "Painting",
+   "nameJa": "絵画（安物）",
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 80,
+   "descEn": "A canvas print. Looks like art, but worth about as much as wallpaper.",
+   "obtain": {
+    "loot": [
+     "building-0",
+     "building-2",
+     "building-14"
+    ]
+   }
+  },
+  {
+   "id": "picture_tube_1",
+   "nameEn": "Painting",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 360,
+   "descEn": "I know nothing about art, but the signature in the corner makes these daubs worth something.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "picture_tube_2",
+   "nameEn": "Painting",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 2640,
+   "descEn": "I know nothing about art, but the signature in the corner makes these daubs worth something.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "picture_tube_3",
+   "nameEn": "Painting",
+   "nameJa": "絵画（レジェンダリー）",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 21936,
+   "descEn": "I know nothing about art, but the signature in the corner makes these daubs worth something.",
+   "obtain": {
+    "loot": [
+     "building-17"
+    ]
+   }
+  },
+  {
+   "id": "electronics_box_1",
+   "nameEn": "Electronics",
+   "nameJa": "電子部品",
+   "rarity": "common",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 50,
+   "descEn": "Just a bundle of wires and circuitry. I could scrap it for copper when I'm in a real pinch.",
+   "obtain": {
+    "loot": [
+     "building-11",
+     "building-19"
+    ]
+   }
+  },
+  {
+   "id": "alcohol_box_1",
+   "nameEn": "Alcohol",
+   "nameJa": "酒",
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "酒",
+   "sale": 50,
+   "descEn": "Cheap booze from a regular grocery store.",
+   "obtain": {
+    "loot": [
+     "building-5",
+     "building-6",
+     "building-12",
+     "building-13",
+     "building-14",
+     "building-15",
+     "building-20",
+     "building-21",
+     "building-24",
+     "building-25"
+    ]
+   }
+  },
+  {
+   "id": "pharma_pack_1",
+   "nameEn": "Medications",
+   "nameJa": "医薬品",
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 50,
+   "descEn": "Just some ordinary medications.",
+   "obtain": {
+    "loot": [
+     "building-10",
+     "building-23"
+    ]
+   }
+  },
+  {
+   "id": "cash_1",
+   "nameEn": "Cash",
+   "nameJa": "現金",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "現金",
+   "sale": null,
+   "descEn": "Spend dirty cash on the Black Market or on developing Shipments.\nAdditionally, you can load it onto the Laundering Desk to transfer it to your bank account.",
+   "obtain": {
+    "loot": [
+     "building-1",
+     "building-5",
+     "building-6",
+     "building-7",
+     "building-8",
+     "building-9",
+     "building-10",
+     "building-11",
+     "building-12",
+     "building-13",
+     "building-14",
+     "building-15",
+     "building-16",
+     "building-18",
+     "building-19",
+     "building-20",
+     "building-21",
+     "building-23",
+     "building-24",
+     "building-25",
+     "building-26",
+     "building-27",
+     "building-28"
+    ]
+   }
+  },
+  {
+   "id": "gold_bar_1",
+   "nameEn": "Gold Bar",
+   "nameJa": "金塊",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝石・貴金属",
+   "sale": 52000,
+   "descEn": "The measurement standard for weight and greed. Heavy, yellow, beautiful. Can be bartered.",
+   "obtain": {
+    "loot": [
+     "building-18"
+    ]
+   }
+  },
+  {
+   "id": "gemstone_1",
+   "nameEn": "Diamond in Case",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝石・貴金属",
+   "sale": 200000,
+   "descEn": "When I look at it, I don't see the refraction of light, but my comfortable life on a tropical island.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "gemstone_2",
+   "nameEn": "Topaz in Case",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝石・貴金属",
+   "sale": 20800,
+   "descEn": "Icy blue. Not as expensive as a diamond, but costs enough to last a lifetime.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "gemstone_3",
+   "nameEn": "Ruby in Case",
+   "nameJa": "ケース入りルビー",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝石・貴金属",
+   "sale": 20000,
+   "descEn": "A blood-red stone. Looks sinister, but the price is nice.",
+   "obtain": {
+    "loot": [
+     "building-18"
+    ]
+   }
+  },
+  {
+   "id": "gemstone_4",
+   "nameEn": "Emerald in Case",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝石・貴金属",
+   "sale": 18000,
+   "descEn": "Green like dollars. My favorite color.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "perfume_1",
+   "nameEn": "INFINITY Perfume",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "香水",
+   "sale": 2356,
+   "descEn": "The smell of money and parties. Awfully long-lasting. I'll suffocate if it breaks in my bag.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "perfume_2",
+   "nameEn": "FLERS Perfume",
+   "nameJa": "FLERS の香水",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "香水",
+   "sale": 210,
+   "descEn": "Has a very strong scent. The trail is so long-lasting you could track down the owner from a mile away.",
+   "obtain": {
+    "loot": [
+     "building-0",
+     "building-1",
+     "building-2",
+     "building-3",
+     "building-4"
+    ]
+   }
+  },
+  {
+   "id": "perfume_3",
+   "nameEn": "TRIO Perfume",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "香水",
+   "sale": 200,
+   "descEn": "A classic fragrance. This is what the bankers I usually rob smell like.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "vinyl_1",
+   "nameEn": "Platinum Disc",
+   "nameJa": "プラチナディスク",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 36936,
+   "descEn": "Someone worked like a dog their whole life for this disc, and all I needed to do to get it was some lighthearted B&E. Life's unfair, isn't it?",
+   "obtain": {
+    "loot": [
+     "building-12",
+     "building-13"
+    ]
+   }
+  },
+  {
+   "id": "vinyl_2",
+   "nameEn": "Golden Disc",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 318180,
+   "descEn": "Someone's ego, framed under glass. No point in hanging it on the wall. Better find a collector with cash to spare and sell it to them.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "baseball_card_1",
+   "nameEn": "Eason McKinley Card",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 22556,
+   "descEn": "The Holy Grail. Don't breathe on it and don't bend the corners. This is my retirement plan right here.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "baseball_card_2",
+   "nameEn": "Damon Strickland Card",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 210,
+   "descEn": "The rookie of the season. Worth mere pennies for now, but who knows?",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1575,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "baseball_card_3",
+   "nameEn": "Maxwell Rivers Card",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 216,
+   "descEn": "A perfectly average player. Nothing special, but the fans will buy it anyway.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1620,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "baseball_card_4",
+   "nameEn": "Trent Carver Card",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 3120,
+   "descEn": "I remember the scandal involving this guy. A dirty reputation always raises the price.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "baseball_card_5",
+   "nameEn": "Bradley Sanderson Card",
+   "nameJa": "ブラッドリー・サンダーソンのカード",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 3376,
+   "descEn": "You can buy a used car for the same price as this piece of cardboard.",
+   "obtain": {
+    "loot": [
+     "building-0",
+     "building-2",
+     "building-3",
+     "building-4"
+    ]
+   }
+  },
+  {
+   "id": "baseball_card_6",
+   "nameEn": "Harley Wanger Card",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 217320,
+   "descEn": "Just junk to me, but a fortune to a collector.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "poker_cards_1",
+   "nameEn": "Poker Powerplay Deck",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 170,
+   "descEn": "Slick cards. Perfect for dealing yourself an ace from your sleeve.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "poker_cards_2",
+   "nameEn": "Mystic Card Chronicles Deck",
+   "nameJa": "Mystic Card Chronicles のデッキ",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 2670,
+   "descEn": "The card back serves as a distraction. While someone is busy examining the patterns, you're picking their pockets.",
+   "obtain": {
+    "loot": [
+     "building-14"
+    ]
+   }
+  },
+  {
+   "id": "poker_cards_3",
+   "nameEn": "Ace's Dominion Deck",
+   "nameJa": "Ace's Dominion のデッキ",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 236,
+   "descEn": "Worn cards. They were played with in every basement in the city. Probably marked.",
+   "obtain": {
+    "loot": [
+     "building-12",
+     "building-13"
+    ]
+   }
+  },
+  {
+   "id": "drugs_1",
+   "nameEn": "Powder",
+   "nameJa": "パウダー",
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 4052,
+   "descEn": "Strong, expensive stuff. Apparently, not for baking.",
+   "obtain": {
+    "loot": [
+     "building-1",
+     "building-3",
+     "building-5",
+     "building-14",
+     "building-16"
+    ]
+   }
+  },
+  {
+   "id": "antique_1",
+   "nameEn": "Deity Statue",
+   "nameJa": "神像",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 4300,
+   "descEn": "Looks quite friendly. I hope it'll bring me luck in the form of cash.",
+   "obtain": {
+    "loot": [
+     "building-17"
+    ]
+   }
+  },
+  {
+   "id": "antique_2",
+   "nameEn": "Golden Cat Statue",
+   "nameJa": "金の猫の像",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 4666,
+   "descEn": "Heavy, tasteless, and made entirely of gold. My favorite cat breed.",
+   "obtain": {
+    "loot": [
+     "building-17"
+    ]
+   }
+  },
+  {
+   "id": "antique_3",
+   "nameEn": "Wooden Figure",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 286,
+   "descEn": "Looks like art, burns like firewood. I won't get much money for it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "antique_4",
+   "nameEn": "Stone Maiden Statue",
+   "nameJa": "石の乙女像",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 27420,
+   "descEn": "The face is ugly, but it's got some nice embellishments. Antique collectors would kill for this.",
+   "obtain": {
+    "loot": [
+     "building-17"
+    ]
+   }
+  },
+  {
+   "id": "antique_5",
+   "nameEn": "Wooden Totem",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 346,
+   "descEn": "A cheap copy for tourists. The only scary thing about it is its poor quality.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "antique_6",
+   "nameEn": "Copper Pitcher",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 320,
+   "descEn": "A fake antique. It's buried underground for a week to be foisted on experts.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "toy_1",
+   "nameEn": "CollectiToy #1 Figure",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 370,
+   "descEn": "It stood on the shelf and watched me rob the apartment. Now it's going to gawk at the fence.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "toy_2",
+   "nameEn": "CollectiToy #2 Figure",
+   "nameJa": "CollectiToy #2 フィギュア",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 370,
+   "descEn": "The red series. Differs from the basic version only in plastic color and the inflated price.",
+   "obtain": {
+    "loot": [
+     "building-12",
+     "building-13"
+    ]
+   }
+  },
+  {
+   "id": "toy_3",
+   "nameEn": "CollectiToy #3 Figure",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 4986,
+   "descEn": "A black-and-white, \"noir\" version of a toy figure. Looks depressing, costs a lot.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "toy_4",
+   "nameEn": "CollectiToy #4 Figure",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 4196,
+   "descEn": "A kid in a cap. Limited edition. Geeks would kill for this plastic toy.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "toy_5",
+   "nameEn": "CollectiToy x TA",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 33896,
+   "descEn": "Made in collaboration with a fashion designer. He just slapped his name on it, and the price skyrocketed.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lighter_1",
+   "nameEn": "Snap-Snap Lighter",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ライター",
+   "sale": 236,
+   "descEn": "Just a lighter. There's one like this in every pocket.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1770,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "lighter_2",
+   "nameEn": "Lerrou Lighter",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ライター",
+   "sale": 200,
+   "descEn": "The case is nice, but the fence would know it's a cheapo.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1500,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "vial_1",
+   "nameEn": "Vial With Supplements",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 250,
+   "descEn": "Watered-down syrup. Looks like colored tap water.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1875,
+      "places": [
+       "building-10",
+       "building-23"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "vial_2",
+   "nameEn": "Vial With Liquid",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 3290,
+   "descEn": "A medicine for the wealthy. It will save your life if you have money.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "vial_3",
+   "nameEn": "Vial With Vaccine",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 170,
+   "descEn": "Liquid immunity. People will kill for this vial if an epidemic breaks out.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1275,
+      "places": [
+       "building-10",
+       "building-23"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "vial_5",
+   "nameEn": "Cosmetic Ampule",
+   "nameJa": "美容アンプル",
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 25216,
+   "descEn": "Face goop. Costs a fortune, but it's basically just water and grease.",
+   "obtain": {
+    "loot": [
+     "building-10",
+     "building-23"
+    ]
+   }
+  },
+  {
+   "id": "vial_6",
+   "nameEn": "Medicinal Ampule",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 3136,
+   "descEn": "There are a lot of zeros on the price tag. That means someone really needs it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "garbage_1",
+   "nameEn": "Trash",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "ガラクタ",
+   "sale": 10,
+   "descEn": "Just some junk. Takes up space in my pocket but isn't worth any money.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "garbage_2",
+   "nameEn": "Broken Camera",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "ガラクタ",
+   "sale": 48,
+   "descEn": "A camera that's no longer usable, nothing of value.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "garbage_3",
+   "nameEn": "Broken Laptop",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "ガラクタ",
+   "sale": 84,
+   "descEn": "The screen is cracked. If the hard drive is dead too, then it's just a paperweight.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "garbage_4",
+   "nameEn": "Broken Toaster",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "ガラクタ",
+   "sale": 120,
+   "descEn": "Something's rattling inside. It doesn't toast bread and is basically worthless. Scrap metal.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "grenade_launcher_shell_1",
+   "nameEn": "Grenade Launcher Shell",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "弾薬",
+   "sale": 104000,
+   "descEn": "A highly destructive grenade launcher shell.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "bush_drugs_1",
+   "nameEn": "Harvest Bag",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 4000,
+   "descEn": "A dense harvest with a characteristic smell. It's very tempting to keep it for myself, but selling this product in bulk is far more profitable.",
+   "obtain": {
+    "random": true,
+    "special": "栽培室で成熟株から収穫する。"
+   }
+  },
+  {
+   "id": "bush_drugs_2",
+   "nameEn": "Harvest Bag",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 6000,
+   "descEn": "A dense harvest with a characteristic smell. It's very tempting to keep it for myself, but selling this product in bulk is far more profitable.",
+   "obtain": {
+    "random": true,
+    "special": "栽培室で成熟株から収穫する。"
+   }
+  },
+  {
+   "id": "bush_drugs_3",
+   "nameEn": "Harvest Bag",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 8000,
+   "descEn": "A dense harvest with a characteristic smell. It's very tempting to keep it for myself, but selling this product in bulk is far more profitable.",
+   "obtain": {
+    "random": true,
+    "special": "栽培室で成熟株から収穫する。"
+   }
+  },
+  {
+   "id": "action_camera_1_full",
+   "nameEn": "Action Camera",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 50000,
+   "descEn": "High-quality POV footage of crimes. Very valuable.",
+   "obtain": {
+    "special": "アクションカメラ（蓄積型）を買って、ゲージ（ポイント）を貯めると、この完成品になる。"
+   }
+  },
+  {
+   "id": "action_camera_2_full",
+   "nameEn": "Action Camera",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 100000,
+   "descEn": "Can be sold for a good price or bartered.",
+   "obtain": {
+    "special": "アクションカメラ（蓄積型）を買って、ゲージ（ポイント）を貯めると、この完成品になる。"
+   }
+  },
+  {
+   "id": "action_camera_3_full",
+   "nameEn": "Action Camera",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 200000,
+   "descEn": "High-quality POV footage of crimes. Very valuable.",
+   "obtain": {
+    "special": "アクションカメラ（蓄積型）を買って、ゲージ（ポイント）を貯めると、この完成品になる。"
+   }
+  },
+  {
+   "id": "egg_faberge_1",
+   "nameEn": "BIG EGG #53",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 550000,
+   "descEn": "A legendary and one-of-a-kind jeweled masterpiece!",
+   "obtain": {
+    "loot": [
+     "building-17"
+    ],
+    "special": "アートギャラリーの展示品（1個）。ガラスケースはガラスカッターでしか開かない。街の外の故買屋で売る（道具ページ「ガラスカッター」）。"
+   }
+  },
+  {
+   "id": "auto_flipper_1",
+   "nameEn": "Jammer",
+   "nameJa": "ジャマー",
+   "rarity": "exotic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "道具",
+   "sale": 64000,
+   "descEn": "A compact, calibrated lockpicking tool. Allows stealing the exhibit at the Grand Hotel. Works silently and quickly.",
+   "obtain": {
+    "special": "非常に低い確率で見つかる。悪名レベルを最大にすると確率が上がる。"
+   }
+  },
+  {
+   "id": "decoder_2",
+   "nameEn": "Decoder",
+   "nameJa": "デコーダー（エピック）",
+   "rarity": "epic",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "道具",
+   "sale": 5000,
+   "descEn": "A disposable device for breaking into other people's structures. Reduces the structure's defense level by the amount of breaching. Can be bartered.",
+   "obtain": {
+    "special": "物々交換でのみ入手できる（道具ページ参照）。"
+   }
+  },
+  {
+   "id": "decoder_1",
+   "nameEn": "Decoder",
+   "nameJa": "デコーダー（アンコモン）",
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "道具",
+   "sale": 1000,
+   "descEn": "A disposable device for breaking into other people's structures. Reduces the structure's defense level by the amount of breaching. Can be bartered.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "decoder_3",
+   "nameEn": "Decoder",
+   "nameJa": "デコーダー（レジェンダリー）",
+   "rarity": "legendary",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "道具",
+   "sale": 40000,
+   "descEn": "A disposable device for breaking into other people's structures. Reduces the structure's defense level by the amount of breaching.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "antique_set_1",
+   "nameEn": "Cheap Antiques",
+   "nameJa": "安物の骨董品",
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "美術品",
+   "sale": 50,
+   "descEn": "Someone tried to fix this junk with instant glue. Collectors will just laugh at me if I show up with something like this.",
+   "obtain": {
+    "loot": [
+     "building-3",
+     "building-17"
+    ]
+   }
+  },
+  {
+   "id": "vial_4",
+   "nameEn": "Vial With Rare Medicine",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 240,
+   "descEn": "A murky goop. Could be medicine, could be poison. Not going to test it on myself.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "vial_7",
+   "nameEn": "Vial With Illegal Drug",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 254,
+   "descEn": "Banned in half of all countries. A rare but dangerous find.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "condoms_1",
+   "nameEn": "Burex Condoms",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "日用品",
+   "sale": 230,
+   "descEn": "Cheap condoms. Use at your own risk.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1725,
+      "places": [
+       "building-6",
+       "building-10",
+       "building-20",
+       "building-21",
+       "building-23",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "condoms_2",
+   "nameEn": "Context Condoms",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "日用品",
+   "sale": 200,
+   "descEn": "All stuff and no fluff. Protection for a matter of minutes.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1500,
+      "places": [
+       "building-6",
+       "building-10",
+       "building-20",
+       "building-21",
+       "building-23",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "condoms_3",
+   "nameEn": "Zipit Condoms",
+   "nameJa": "Zipit コンドーム",
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "日用品",
+   "sale": 2860,
+   "descEn": "In and out. For those who are always in a rush.",
+   "obtain": {
+    "loot": [
+     "building-10",
+     "building-23"
+    ]
+   }
+  },
+  {
+   "id": "condoms_4",
+   "nameEn": "LUX Condoms",
+   "nameJa": "LUX コンドーム",
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "日用品",
+   "sale": 3566,
+   "descEn": "As thin as my wallet after an encounter with a police officer. Can barely feel them.",
+   "obtain": {
+    "loot": [
+     "building-14"
+    ]
+   }
+  },
+  {
+   "id": "condoms_5",
+   "nameEn": "Playgirl Condoms",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "日用品",
+   "sale": 22960,
+   "descEn": "The best you can buy. Or steal.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "pharma_tools_2",
+   "nameEn": "Microscope",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 194620,
+   "descEn": "Helps to tell borax from a top-grade product.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "pharma_tools_3",
+   "nameEn": "Glucometer",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 3816,
+   "descEn": "Prick your finger and check your blood sugar. Simple as.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "pharma_tools_4",
+   "nameEn": "Blood Pressure Monitor",
+   "nameJa": "血圧計",
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 5176,
+   "descEn": "Painfully squeezes the arm. Reminds me of how I got cuffed by the cops last month.",
+   "obtain": {
+    "loot": [
+     "building-10",
+     "building-23"
+    ],
+    "shops": [
+     {
+      "price": 38820,
+      "places": [
+       "building-10",
+       "building-23"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pharma_tools_5",
+   "nameEn": "Dental Loupes",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 30620,
+   "descEn": "Optics for dentists. Or for watching store security.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "perfume_4",
+   "nameEn": "LACROCAS Perfume",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "香水",
+   "sale": 3316,
+   "descEn": "Flowery water for people with delicate sensibilities. It's expensive, and the bottle is heavy.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "perfume_5",
+   "nameEn": "DUCHEE Perfume",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "香水",
+   "sale": 20226,
+   "descEn": "An elegant bottle. Contains alcohol and aromatic compounds on the inside and an aura of luxury on the outside.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "phone_5",
+   "nameEn": "Tuver Phone",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 21390,
+   "descEn": "A fusion of high-quality metal and ambition. A phone for those who only receive calls and don't make them themselves.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "console_5",
+   "nameEn": "X-STATION VR Console",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 28350,
+   "descEn": "A virtual reality headset. People put it on but forget to lock their doors. Which is convenient.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "gemstone_5",
+   "nameEn": "Amethyst in Case",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝石・貴金属",
+   "sale": 18800,
+   "descEn": "A purple stone. I could use it, but I'd rather sell it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "poker_cards_4",
+   "nameEn": "Bad Habit Deck",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 3156,
+   "descEn": "A loser's deck. Better keep your hand on your holster if you see it on the table.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "poker_cards_5",
+   "nameEn": "Joker's Choice Deck",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 22556,
+   "descEn": "A collector's dream. If sealed, it's worth more than the pot in a high rollers' game.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lighter_3",
+   "nameEn": "RedOlive Lighter",
+   "nameJa": "RedOlive ライター",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ライター",
+   "sale": 2976,
+   "descEn": "Red and flashy. Losing it is easy, but finding a new owner for it is a piece of cake too.",
+   "obtain": {
+    "loot": [
+     "building-12",
+     "building-13"
+    ]
+   }
+  },
+  {
+   "id": "lighter_4",
+   "nameEn": "Clipper Lighter",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ライター",
+   "sale": 3176,
+   "descEn": "A classic with an imprint. I could use it as currency if I wanted to.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lighter_5",
+   "nameEn": "SkyDragon Lighter",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ライター",
+   "sale": 20820,
+   "descEn": "A fire-breathing dragon. Tacky, but rich kids love stuff like this.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "drugs_2",
+   "nameEn": "Loose Leaves",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 226,
+   "descEn": "Brewed at a temperature of 420 degrees Fahrenheit.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "drugs_3",
+   "nameEn": "Vitamin E",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 310,
+   "descEn": "A popular confidence booster.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "drugs_4",
+   "nameEn": "Sugar",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 284,
+   "descEn": "Makes criminal life a little sweeter.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "drugs_5",
+   "nameEn": "Chewing Gum",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 3164,
+   "descEn": "Sharpens your mind.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "drugs_6",
+   "nameEn": "Candy",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 23246,
+   "descEn": "Candy for those who really want to go breaking bad.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "drugs_bricket_1",
+   "nameEn": "Brick",
+   "nameJa": "ブリック",
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 120,
+   "descEn": "Looks like a construction block, but you won't be able to build a house with it. It will, however, blow the roof of your mind off.",
+   "obtain": {
+    "loot": [
+     "building-1",
+     "building-17",
+     "building-21"
+    ]
+   }
+  },
+  {
+   "id": "gunpowder_1",
+   "nameEn": "Basic Gunpowder Kit",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "銃器用品",
+   "sale": 330,
+   "descEn": "Gets damp if you look at it wrong and fouls the barrel. Cheap gunpowder for those who couldn't care less if their gun misfires or not.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2475,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "gunpowder_2",
+   "nameEn": "Standard Gunpowder Kit",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "銃器用品",
+   "sale": 3600,
+   "descEn": "Makes for a smooth shot with no surprises. Gunsmiths always pay well for it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "gunpowder_3",
+   "nameEn": "Refined Gunpowder Kit",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "銃器用品",
+   "sale": 20000,
+   "descEn": "A chemical wonder in its purest form. Better sell it for a huge score before it gets me into trouble.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "blade_1",
+   "nameEn": "Imperial Collectible Knife",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ナイフ",
+   "sale": 504,
+   "descEn": "D2 steel. Cuts perfectly. So beautiful I don't even want to use it.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3780,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "blade_2",
+   "nameEn": "Aeron Collectible Knife",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ナイフ",
+   "sale": 590,
+   "descEn": "Titanium and swag. Too clean for my work, better to sell it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "blade_3",
+   "nameEn": "Streamline Collectible Knife",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ナイフ",
+   "sale": 5008,
+   "descEn": "Nothing but the essentials. Easy to hide in a boot. A valuable item for sale.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "blade_4",
+   "nameEn": "Cyber Collectible Knife",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ナイフ",
+   "sale": 5248,
+   "descEn": "Has a carbon blade. Looks like a prop from a sci-fi movie.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "blade_5",
+   "nameEn": "Nightfall Collectible Knife",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ナイフ",
+   "sale": 27784,
+   "descEn": "It's not just a weapon, but a piece of art. I'll hit the jackpot if I don't ruin the packaging.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "blade_6",
+   "nameEn": "Shade Collectible Knife",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "ナイフ",
+   "sale": 199784,
+   "descEn": "You can tell right away that it's handmade. A knife like this is valued for more than just its sharpness.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "weaponparts_box_1",
+   "nameEn": "Weapon Parts",
+   "nameJa": "武器部品",
+   "rarity": "common",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "銃器用品",
+   "sale": 50,
+   "descEn": "Pins and springs. Small parts that are always getting lost.",
+   "obtain": {
+    "loot": [
+     "building-9",
+     "building-27"
+    ]
+   }
+  },
+  {
+   "id": "fluffy_cuffs_1",
+   "nameEn": "Fluffy Handcuffs",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "日用品",
+   "sale": 5776,
+   "descEn": "A bedroom toy. The fur is soft, the metal is sturdy. Don't ask me where I got these.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "dildo_1",
+   "nameEn": "Exotic Tool",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "日用品",
+   "sale": 39976,
+   "descEn": "A weird-looking thing. Seems dangerous. Maybe it's for torture, or maybe for something else.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "pharma_tools_1",
+   "nameEn": "Thermometer",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 246,
+   "descEn": "They used to put mercury in these.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1845,
+      "places": [
+       "building-10",
+       "building-23"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "pharma_tools_6",
+   "nameEn": "Ophthalmoscope",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "医療品",
+   "sale": 206,
+   "descEn": "Some kind of medical device. It probably isn't cheap if it looks so professional.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "journal_1",
+   "nameEn": "VERSIA Magazine",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 436,
+   "descEn": "A glossy fashion magazine. I could flip through to find out what the rich are wearing.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3270,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal_2",
+   "nameEn": "AURORA MODE Magazine",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 410,
+   "descEn": "Everything is glittery and shiny. A magazine for magpies with credit cards.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3075,
+      "places": [
+       "building-6",
+       "building-20",
+       "building-21",
+       "building-24"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "journal_3",
+   "nameEn": "MONOLITH Magazine",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 5956,
+   "descEn": "They say black clothes are stylish. For me, black clothes are a work uniform.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "journal_4",
+   "nameEn": "VELVET RIOT Magazine",
+   "nameJa": "VELVET RIOT 誌",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 4766,
+   "descEn": "A billionaire's widow on the cover. Or a murderer. In our world, that's often the same thing.",
+   "obtain": {
+    "loot": [
+     "building-1"
+    ]
+   }
+  },
+  {
+   "id": "journal_5",
+   "nameEn": "OPALINE Magazine",
+   "nameJa": "OPALINE 誌",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 32226,
+   "descEn": "Collectors buy this rare issue just to leave it on the table and make their guests turn green. Easy money.",
+   "obtain": {
+    "loot": [
+     "building-0",
+     "building-2",
+     "building-3",
+     "building-4"
+    ]
+   }
+  },
+  {
+   "id": "ring_6",
+   "nameEn": "PRIDE Ring",
+   "nameJa": "PRIDE の指輪",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 34876,
+   "descEn": "The stone shimmers with a pink hue like expensive champagne. It costs so much that I'm afraid to hold it in my hands.",
+   "obtain": {
+    "loot": [
+     "building-5"
+    ]
+   }
+  },
+  {
+   "id": "ring_7",
+   "nameEn": "WISH Ring",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝飾品",
+   "sale": 320616,
+   "descEn": "You don't see a ring like this every day. It's hard to even imagine how much people will pay for it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "broken_video_card",
+   "nameEn": "Warehouse",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 400,
+   "descEn": "An outbuilding for accommodating a large number of additional storage items.",
+   "obtain": {}
+  },
+  {
+   "id": "video_card_1",
+   "nameEn": "Warehouse",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Electronics",
+   "catalogJa": "電子機器",
+   "kindJa": "電子機器",
+   "sale": 4000,
+   "descEn": "An outbuilding for accommodating a large number of additional storage items.",
+   "obtain": {}
+  },
+  {
+   "id": "police_evidence_1",
+   "nameEn": "Evidence",
+   "nameJa": "証拠品",
+   "rarity": "epic",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "証拠品",
+   "sale": 4000,
+   "descEn": "Can be bartered for an ID card that opens the Police Station's armory.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lab_crystal_1",
+   "nameEn": "Crystalline Powder",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 1000,
+   "descEn": "Small shards of a dense crystalline material obtained by mechanical crushing.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lab_crystal_2",
+   "nameEn": "Crystalline Powder",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 2000,
+   "descEn": "Small shards of a dense crystalline material obtained by mechanical crushing.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lab_crystal_3",
+   "nameEn": "Crystalline Powder",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Supplies",
+   "catalogJa": "物資",
+   "kindJa": "薬物",
+   "sale": 4000,
+   "descEn": "Small shards of a dense crystalline material obtained by mechanical crushing.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "roulette_chip_1",
+   "nameEn": "Chips",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "カジノチップ",
+   "sale": 10,
+   "descEn": "Can be cashed out at Lenny's Motel.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "roulette_chip_5",
+   "nameEn": "Chips",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "カジノチップ",
+   "sale": 10,
+   "descEn": "Can be cashed out at Lenny's Motel.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "roulette_chip_25",
+   "nameEn": "Chips",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "カジノチップ",
+   "sale": 10,
+   "descEn": "Can be cashed out at Lenny's Motel.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "roulette_chip_50",
+   "nameEn": "Chips",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "カジノチップ",
+   "sale": 10,
+   "descEn": "Can be cashed out at Lenny's Motel.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "roulette_chip_100",
+   "nameEn": "Chips",
+   "nameJa": null,
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "カジノチップ",
+   "sale": 10,
+   "descEn": "Can be cashed out at Lenny's Motel.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lottery_ticket_1",
+   "nameEn": "Lottery Ticket",
+   "nameJa": "宝くじ",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝くじ",
+   "sale": 40,
+   "descEn": "A cheap lottery ticket. Could turn out to be worthless, or could become your ticket to a new life.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "lottery_ticket_low_1",
+   "nameEn": "Lottery Ticket",
+   "nameJa": "宝くじ",
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝くじ",
+   "sale": 1,
+   "descEn": "It's not every day that luck just falls into your lap. Don't jinx it.",
+   "obtain": {
+    "random": true,
+    "special": "未使用の宝くじ（$40）を使うと、結果としてこのどれかの券に変わる（ハズレ$1／$10,000／$250,000／$1,000,000）。"
+   }
+  },
+  {
+   "id": "lottery_ticket_medium_1",
+   "nameEn": "Lottery Ticket",
+   "nameJa": "宝くじ",
+   "rarity": "epic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝くじ",
+   "sale": 10000,
+   "descEn": "It's not every day that luck just falls into your lap. Don't jinx it.",
+   "obtain": {
+    "random": true,
+    "special": "未使用の宝くじ（$40）を使うと、結果としてこのどれかの券に変わる（ハズレ$1／$10,000／$250,000／$1,000,000）。"
+   }
+  },
+  {
+   "id": "lottery_ticket_high_1",
+   "nameEn": "Lottery Ticket",
+   "nameJa": "宝くじ",
+   "rarity": "legendary",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝くじ",
+   "sale": 250000,
+   "descEn": "It's not every day that luck just falls into your lap. Don't jinx it.",
+   "obtain": {
+    "random": true,
+    "special": "未使用の宝くじ（$40）を使うと、結果としてこのどれかの券に変わる（ハズレ$1／$10,000／$250,000／$1,000,000）。"
+   }
+  },
+  {
+   "id": "lottery_ticket_jackpot_1",
+   "nameEn": "Lottery Ticket",
+   "nameJa": "宝くじ",
+   "rarity": "exotic",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "宝くじ",
+   "sale": 1000000,
+   "descEn": "It's not every day that luck just falls into your lap. Don't jinx it.",
+   "obtain": {
+    "random": true,
+    "special": "未使用の宝くじ（$40）を使うと、結果としてこのどれかの券に変わる（ハズレ$1／$10,000／$250,000／$1,000,000）。"
+   }
+  },
+  {
+   "id": "wallet_1",
+   "nameEn": "Lost Wallet",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "中身入り",
+   "sale": 40,
+   "descEn": "Just an ordinary wallet. I should look inside, maybe there's something valuable there.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "figurine_1",
+   "nameEn": "Fragile Figurine",
+   "nameJa": "壊れやすい置物",
+   "rarity": "uncommon",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "置物",
+   "sale": 80,
+   "descEn": "A cheap trinket. Looks like there's something inside. It's worth breaking it open to take a look.",
+   "obtain": {
+    "loot": [
+     "building-17"
+    ]
+   }
+  },
+  {
+   "id": "package_1",
+   "nameEn": "Parcel",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Other items",
+   "catalogJa": "その他",
+   "kindJa": "中身入り",
+   "sale": 240,
+   "descEn": "A tightly sealed delivery package. It's worth opening it to see if there's anything valuable inside.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cube_1",
+   "nameEn": "Puzzle",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 8,
+   "descEn": "A classic puzzle. I can try solving it, but it's unlikely.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cube_2",
+   "nameEn": "Puzzle",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 8,
+   "descEn": "A classic puzzle. I can try solving it, but it's unlikely.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cube_3",
+   "nameEn": "Puzzle",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 8,
+   "descEn": "A classic puzzle. I can try solving it, but it's unlikely.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cube_4",
+   "nameEn": "Puzzle",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 8,
+   "descEn": "A classic puzzle. I can try solving it, but it's unlikely.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "cube_5",
+   "nameEn": "Puzzle",
+   "nameJa": null,
+   "rarity": "common",
+   "catalogEn": "Valuables",
+   "catalogJa": "貴重品",
+   "kindJa": "コレクター品",
+   "sale": 8,
+   "descEn": "A classic puzzle. I can try solving it, but it's unlikely.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_parts_6",
+   "nameEn": "Spark Plugs",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 280,
+   "descEn": "They might seem small, but you won't get very far without them. It certainly can't hurt to have a spare one.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_parts_2",
+   "nameEn": "Car Headlight",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 330,
+   "descEn": "Blindingly bright. Better sell it.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2475,
+      "places": [
+       "building-21"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "car_parts_4",
+   "nameEn": "DW-04",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 246,
+   "descEn": "Gets rid of hinge squeak. I should sell it to someone who repairs doors after I break them.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 1845,
+      "places": [
+       "building-21"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "car_spare_parts_1",
+   "nameEn": "Car Parts",
+   "nameJa": "車の部品",
+   "rarity": "common",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 50,
+   "descEn": "A pile of oily metal. Weighs a ton but is worth very little.",
+   "obtain": {
+    "loot": [
+     "building-0",
+     "building-1",
+     "building-2",
+     "building-4",
+     "building-21"
+    ]
+   }
+  },
+  {
+   "id": "weapon_trinket_1",
+   "nameEn": "Gyroscope",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 426,
+   "descEn": "I have no idea what it's for. But it looks too expensive to be useless.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "weapon_trinket_4",
+   "nameEn": "Modern Compass",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 410,
+   "descEn": "With something like this, you definitely won't get lost. And I'm sure there'll be a buyer for it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "equip_carbine_3",
+   "nameEn": "Reinforced Carabiner",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 4380,
+   "descEn": "Secure hold, great price. Sells faster than the gate snaps shut.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_parts_5",
+   "nameEn": "Steering Wheel",
+   "nameJa": "ハンドル",
+   "rarity": "epic",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 5360,
+   "descEn": "Hopefully, the airbag is intact. The thing wasn't easy to remove, but the demand for those is insane.",
+   "obtain": {
+    "loot": [
+     "building-21"
+    ]
+   }
+  },
+  {
+   "id": "car_device_3",
+   "nameEn": "Dashcam",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車載機器",
+   "sale": 3520,
+   "descEn": "Looks pretty good. Could get a decent amount of money for one like this.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "equipment_4",
+   "nameEn": "Field Ration",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 716,
+   "descEn": "Food wrapped in plastic. Tastes like cardboard but doesn't spoil for years.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 5370,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "equipment_1",
+   "nameEn": "Laser Rangefinder",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 430,
+   "descEn": "Measures distance with a laser. I won't even bother figuring out how to use it and just sell it.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3225,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "equipment_2",
+   "nameEn": "Binoculars",
+   "nameJa": "双眼鏡",
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 470,
+   "descEn": "Optics for seeing far away. But I rely on my own eyesight and intuition.",
+   "obtain": {
+    "loot": [
+     "building-8",
+     "building-28"
+    ],
+    "shops": [
+     {
+      "price": 3525,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "equip_carbine_1",
+   "nameEn": "Carabiner Set",
+   "nameJa": "カラビナセット",
+   "rarity": "common",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 50,
+   "descEn": "Made of cheap aluminum. I wouldn't go climbing with these for sure. Might make an okay keychain, though.",
+   "obtain": {
+    "loot": [
+     "building-8",
+     "building-28"
+    ]
+   }
+  },
+  {
+   "id": "car_trinket_3",
+   "nameEn": "Car Perfume",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "カー用品",
+   "sale": 2560,
+   "descEn": "It's a small thing, but nice scents are always in demand.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_trinket_4",
+   "nameEn": "Racer Keychain",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "カー用品",
+   "sale": 2200,
+   "descEn": "Just a trinket, but car enthusiasts have their own opinions on things like this.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "equipment_10",
+   "nameEn": "Premium Multitool",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 2640,
+   "descEn": "Perfect build. Too expensive for dirty work, but can be sold at an excellent price.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "weapon_cleaning_2",
+   "nameEn": "Professional Gun Cleaning Kit",
+   "nameJa": "プロ用銃手入れキット",
+   "rarity": "epic",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 2950,
+   "descEn": "A whole suitcase full of tools. For those who love their gun more than their mother.",
+   "obtain": {
+    "loot": [
+     "building-9",
+     "building-27"
+    ]
+   }
+  },
+  {
+   "id": "gun_grease_2",
+   "nameEn": "Professional Gun Grease",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 3588,
+   "descEn": "My gun can do without it, and a sealed can is easily turned into cash.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "weapon_trinket_2",
+   "nameEn": "Ballistic Chronograph",
+   "nameJa": null,
+   "rarity": "epic",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 3566,
+   "descEn": "A toy for professional gunsmiths. I have no use for measuring bullet velocity, but the fence will pay generously for it.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_trinket_5",
+   "nameEn": "Pit Bull Bobblehead",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "カー用品",
+   "sale": 20160,
+   "descEn": "A funny-looking figurine. I'm sure I can find someone who'd want to put it on their dash.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "burner_3",
+   "nameEn": "High-precision Stove",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 32904,
+   "descEn": "Fine flame adjustment. Clog the delicate nozzle and you'll lose a ton of money. Better sell it to the experts right away.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_parts_8",
+   "nameEn": "Premium Car Compressor",
+   "nameJa": "高級カーコンプレッサー",
+   "rarity": "legendary",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 29760,
+   "descEn": "An expensive model. People usually buy one of those just once, and it lasts a long time.",
+   "obtain": {
+    "loot": [
+     "building-21"
+    ]
+   }
+  },
+  {
+   "id": "equipment_7",
+   "nameEn": "Modern Tactical Binoculars",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 26510,
+   "descEn": "Elite tactical optics. Useless in combat, but fences will gladly transform this into cash.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "equip_carbine_4",
+   "nameEn": "Tactical Carabiner",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 23200,
+   "descEn": "Military standard. Can withstand a tank's weight. Gear fences would pay insane money for this.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "weapon_trinket_3",
+   "nameEn": "Drone Controller",
+   "nameJa": "ドローンのコントローラー",
+   "rarity": "legendary",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 24890,
+   "descEn": "An encrypted remote control for an elite drone. Useless without the drone itself, but someone will pay a fortune for it.",
+   "obtain": {
+    "loot": [
+     "building-9",
+     "building-27"
+    ]
+   }
+  },
+  {
+   "id": "weapon_cleaning_1",
+   "nameEn": "Gun Cleaning Kit",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 370,
+   "descEn": "A cleaning rod and some gun grease. Cleaning the barrel is tedious, but life is more important than being lazy.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2775,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "gun_grease_1",
+   "nameEn": "Gun Grease",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 370,
+   "descEn": "Keep the barrel well-oiled, or it'll jam at the worst possible moment. That's the law of the streets.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2775,
+      "places": [
+       "building-9",
+       "building-27"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "car_parts_1",
+   "nameEn": "Royal Motors Emblem",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車の部品",
+   "sale": 17076,
+   "descEn": "I often see cars of this brand in the city, but none have this emblem.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "gun_grease_3",
+   "nameEn": "Synthetic Gun Grease",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "銃器用品",
+   "sale": 26444,
+   "descEn": "Top-grade composition. It'd be a crying shame to waste on my own gun. Better sell it to some artisan for a hefty sum.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "equipment_11",
+   "nameEn": "Collectible Multitool",
+   "nameJa": "コレクター向けマルチツール",
+   "rarity": "legendary",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 30400,
+   "descEn": "A custom piece. If I break one part, I'll lose a fortune. Needs to be sold to a connoisseur, and fast.",
+   "obtain": {
+    "loot": [
+     "building-8",
+     "building-28"
+    ]
+   }
+  },
+  {
+   "id": "car_device_5",
+   "nameEn": "Premium Dashcam",
+   "nameJa": null,
+   "rarity": "legendary",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車載機器",
+   "sale": 21280,
+   "descEn": "Pricey. People don't buy these if they're trying to save money",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_device_2",
+   "nameEn": "Cheap Car Stereo",
+   "nameJa": "安物のカーステレオ",
+   "rarity": "uncommon",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車載機器",
+   "sale": 440,
+   "descEn": "Just a regular car stereo. I'm sure there's someone out there who could use one.",
+   "obtain": {
+    "loot": [
+     "building-21"
+    ]
+   }
+  },
+  {
+   "id": "car_device_1",
+   "nameEn": "Affordable Dashcam",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "車載機器",
+   "sale": 280,
+   "descEn": "A simple dashcam. It's not the best, but it's definitely worth the money.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "car_trinket_1",
+   "nameEn": "Hanging Dice",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Vehicles and parts",
+   "catalogJa": "車両・パーツ",
+   "kindJa": "カー用品",
+   "sale": 160,
+   "descEn": "A common car accessory. It doesn't cost much, but it does have character.",
+   "obtain": {
+    "random": true
+   }
+  },
+  {
+   "id": "burner_1",
+   "nameEn": "Camping Stove",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 348,
+   "descEn": "It hisses and smokes half of the time. A heavy piece of junk that will bring me some loose change at best.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 2610,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "equip_carbine_2",
+   "nameEn": "Steel Carabiner",
+   "nameJa": null,
+   "rarity": "uncommon",
+   "catalogEn": "Equipment",
+   "catalogJa": "装備",
+   "kindJa": "アウトドア用品",
+   "sale": 410,
+   "descEn": "Heavy and worn. Not worth much, but always in demand.",
+   "obtain": {
+    "shops": [
+     {
+      "price": 3075,
+      "places": [
+       "building-8",
+       "building-28"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
