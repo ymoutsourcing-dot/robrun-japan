@@ -1,0 +1,162 @@
+{
+  "id": "clan-business",
+  "title": "クランとビジネス支配",
+  "titleEn": "Clans & Control Over Businesses",
+  "summary": "クランの作り方と、街のビジネス（店・ホテル）や砂漠の地区をクランで支配する仕組み。申し込み条件、「話し合い（Sit-down）」からクラン戦までの流れ、時間帯、報酬と回収場所をまとめる。",
+  "updatedAt": "2026-11-29",
+  "sources": {
+    "rrg-text": {
+      "label": "Rob Run Guide に収録されたゲーム内テキスト（ゲームファイル由来）",
+      "url": "https://robrunguide.app/en-US/map/looty-bay",
+      "kind": "data"
+    },
+    "ingame-business": {
+      "label": "ゲーム内の「CONTROL OVER BUSINESSES」画面（プレイヤーのスクリーンショット・2026/11/29）",
+      "url": "/changelog",
+      "kind": "official"
+    },
+    "steam-globalmap": {
+      "label": "公式記事「ROB RUN: Global Map」（2026/9/24・Steam）",
+      "url": "https://store.steampowered.com/news/app/4262460/view/717917092255368502",
+      "kind": "official"
+    }
+  },
+  "sections": [
+    {
+      "heading": "クランとは",
+      "facts": [
+        {
+          "text": "クランはサイドメニューの「Clan」タブから参加・作成する。クランを作るには、銀行口座に洗浄済みの資金が必要。",
+          "source": "kefir-clan"
+        },
+        {
+          "text": "メンバーは一緒に戦って、砂漠の地区と街のビジネスの支配を奪い合う。",
+          "source": "kefir-clan"
+        },
+        {
+          "text": "ゲーム内の説明では「ビジネスを奪って支配し、クランを繁栄させる」。支配したビジネスは収入を生み、クランのメンバー全員にボーナスを与える。",
+          "source": "rrg-text"
+        }
+      ]
+    },
+    {
+      "heading": "ビジネス支配の流れ",
+      "facts": [
+        {
+          "text": "ビジネスを支配するには、店などの入口の案内板から申し込む（CLAIM）。",
+          "source": "rrg-text"
+        },
+        {
+          "text": "申し込むと「話し合い（Sit-down）」が始まり、締め切りまでの残り時間が表示される。ボスたちは「より大きな取り分を差し出すと申し出たクラン」を2つ選ぶ。",
+          "source": "ingame-business"
+        },
+        {
+          "text": "話し合いに勝った2クランだけが、そのビジネスをかけた戦い（Conflict）に進む。「ビジネスを支配するには、話し合いに勝ち、ライバルのクランとの対決で勝つ必要がある」（ゲーム内テキスト）。",
+          "source": "rrg-text"
+        },
+        {
+          "text": "申し込みが通ると「Claim won: ○○。戦いの開始は △△時」と通知され、開始が近づくと「集合！」の通知が出る。戦いの参加人数には上限がある。",
+          "source": "rrg-text"
+        },
+        {
+          "text": "勝てば「クランがその物件を支配した」、負ければ支配を失う。今支配しているクランも、挑まれれば守る側として戦う。",
+          "source": "rrg-text"
+        }
+      ]
+    },
+    {
+      "heading": "規模と人数",
+      "facts": [
+        {
+          "text": "ビジネスには小・中・大の3つの規模があり、戦いの人数は規模で決まる：小＝3対3、中＝6対6、大＝12対12。",
+          "source": "rrg-text"
+        },
+        {
+          "text": "例：リーフホテル（Reef Hotel）は3対3の小規模ビジネス。",
+          "source": "ingame-business"
+        },
+        {
+          "text": "どの規模のビジネスを支配できるかは、クランの段階で「小規模の支配」「中規模の支配」「大規模の支配」と分かれているようだ（ゲーム内テキストの項目名から。解放条件は未確認）。",
+          "source": "rrg-text",
+          "derived": true
+        }
+      ]
+    },
+    {
+      "heading": "申し込みの条件（リーフホテルの例）",
+      "facts": [
+        {
+          "text": "クランのメンバーであること。",
+          "source": "ingame-business"
+        },
+        {
+          "text": "クランでの役職がオフィサー（Officer）以上であること。",
+          "source": "ingame-business"
+        },
+        {
+          "text": "クラン口座の残高が一定以上あること（リーフホテルは50,000）。",
+          "source": "ingame-business"
+        }
+      ]
+    },
+    {
+      "heading": "時間帯",
+      "facts": [
+        {
+          "text": "申し込みも戦いも 20:00〜翌6:00 の間だけ（ゲーム内表示）。それ以外の時間は「今は申し込めない」と出る。どのタイムゾーン基準かは未確認。",
+          "source": "rrg-text"
+        }
+      ]
+    },
+    {
+      "heading": "報酬と回収",
+      "facts": [
+        {
+          "text": "支配したビジネスは1時間ごとに収入を生む。リーフホテルは1時間あたり+$83,333。",
+          "source": "ingame-business"
+        },
+        {
+          "text": "リーフホテルの収入を1日に直すと約$200万（$83,333×24）。",
+          "source": "ingame-business",
+          "derived": true
+        },
+        {
+          "text": "ビジネス支配の税（収入）は、クランリーダーが住んでいる集落の借金取りのバン（Debt Collectors' Van）で回収する。",
+          "source": "rrg-text",
+          "link": "/guides/map-settlements"
+        },
+        {
+          "text": "回収した現金は運んでいる間に奪われうる。集落の税と同じく、回収したらすぐ洗浄するのが安全。",
+          "source": "steam-globalmap",
+          "link": "/guides/money"
+        }
+      ]
+    },
+    {
+      "heading": "地区の支配とのつながり",
+      "facts": [
+        {
+          "text": "砂漠の地区もクランで支配する。支配クランは、その地区の集落オーナーに払われる税の一部を受け取り、資金洗浄の速度が上がる（地区レベルが高いほど大きい）。",
+          "source": "steam-pyramid",
+          "link": "/guides/map-settlements"
+        },
+        {
+          "text": "頂点は「影の総督（Shadow Governor）」：中央の Highlands を支配するクランのリーダーで、ゲーム世界に1人だけ。そのクランは最良の洗浄レートを得て、マップ上の他の全クランに課税する。",
+          "source": "steam-pyramid"
+        },
+        {
+          "text": "地区の支配も、ビジネスと同じく申し込み（Claim）→ 戦い（Conflict）で決まる（ゲーム内に「地区○○の申し込みに勝った／負けた」「地区○○の戦いに勝った」という通知がある）。",
+          "source": "rrg-text"
+        }
+      ]
+    }
+  ],
+  "unknowns": [
+    "話し合いで「取り分」をどれだけ差し出すと選ばれるのか、その取り分はどこから払われるのか",
+    "中規模・大規模ビジネスの収入額と申し込み条件（残高）",
+    "支配したビジネスがメンバー全員に与える「ボーナス」の中身",
+    "クランの段階（小・中・大規模の支配）の上げ方",
+    "申し込み・戦いの時間（20:00〜6:00）がどのタイムゾーン基準か",
+    "戦いのルール（勝利条件・時間・場所）"
+  ]
+}
