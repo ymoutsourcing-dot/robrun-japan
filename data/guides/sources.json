@@ -383,5 +383,10 @@
     "label": "ゲーム内の「CONTROL OVER BUSINESSES」画面（プレイヤーのスクリーンショット・2026/11/29）",
     "url": "/changelog",
     "kind": "official"
+  },
+  "rrg-shops": {
+    "label": "Rob Run Guide「Looty Bay」マップの店の品ぞろえ・値段（ゲームファイル由来）",
+    "url": "https://robrunguide.app/en-US/map/looty-bay",
+    "kind": "data"
   }
 }
