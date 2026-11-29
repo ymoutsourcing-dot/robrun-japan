@@ -378,5 +378,10 @@
     "label": "ゲーム内の Looty Bay の地図（プレイヤーのスクリーンショット・2026/11/28）",
     "url": "/guides/map-looty-bay",
     "kind": "official"
+  },
+  "ingame-business": {
+    "label": "ゲーム内の「CONTROL OVER BUSINESSES」画面（プレイヤーのスクリーンショット・2026/11/29）",
+    "url": "/changelog",
+    "kind": "official"
   }
 }
