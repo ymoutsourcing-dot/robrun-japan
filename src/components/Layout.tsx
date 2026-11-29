@@ -16,6 +16,7 @@ const NAV = [
   { to: "/calculator", label: "費用計算" },
   { to: "/recommended", label: "おすすめ" },
   { to: "/guides", label: "攻略" },
+  { to: "/guides/clan-business", label: "クラン" },
   { to: "/tips", label: "小ネタ" },
 ];
 /** PCでは「その他」ドロップダウンにまとめる項目 */
