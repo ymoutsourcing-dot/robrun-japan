@@ -65,6 +65,18 @@
           "source": "ingame-clan"
         },
         {
+          "text": "「CONFLICTS」タブ：左に予定されている戦い（CONFLICTS）、中央に出している申し込み（CLAIMS）の一覧。何もなければ「No conflicts scheduled yet」「No active claims」と出る。",
+          "source": "ingame-clan"
+        },
+        {
+          "text": "「CONTROL OVER BUSINESSES」タブ：資金洗浄の速度ボーナス・支配している地区の数・支配している物件（ビジネス）の数と、クランが支配している物件の一覧（CONTROLLED BY CLAN）。",
+          "source": "ingame-clan"
+        },
+        {
+          "text": "同じタブに税の欄があり、ビジネス支配の税はクランリーダーが住んでいる集落で回収すると書かれている。回収できる税がないときは「NO TAXES」。",
+          "source": "ingame-clan"
+        },
+        {
           "text": "評判ポイントの貯め方と使い道は未確認。",
           "source": "ingame-clan"
         }
