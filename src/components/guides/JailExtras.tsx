@@ -1,8 +1,18 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { Link } from "react-router-dom";
 import { Lock, CheckCircle2, AlertTriangle } from "lucide-react";
 import { items, displayNameEn, displayNameJa } from "../../lib/data";
-import { JAIL, assetsForYears, minDaysFor, yearsFromAssets } from "../../lib/guides";
+import { JAIL, assetsForYears, jailTimeGuide, minDaysFor, yearsFromAssets } from "../../lib/guides";
+import { SourceTag } from "../GuideBody";
+import jailJson from "../../../data/guides/jail-time.json";
+
+interface CourtItems {
+  charges: { en: string; ja: string; note: string }[];
+  money: { group: string; en: string; ja: string; note: string; ex1: string; ex2: string }[];
+  totals: { label: string; ex1: string; ex2: string }[];
+  source: string;
+}
+const COURT = (jailJson as unknown as { courtItems: CourtItems }).courtItems;
 import { money } from "../../lib/format";
 import { useProgress } from "../../store/progress";
 import { ItemIcon, Section, TierBadge } from "../ui";
@@ -15,6 +25,7 @@ export default function JailExtras() {
   const setJailYears = useProgress((s) => s.setJailYears);
   const researched = useProgress((s) => s.researched);
   const [assets, setAssets] = useState("5000000");
+  const [debt, setDebt] = useState(false);
   const assetsNum = Number(assets.replace(/[^\d]/g, "")) || 0;
   const cur = jailYears ?? 0;
   return (
@@ -105,10 +116,14 @@ export default function JailExtras() {
             onChange={(e) => setAssets(e.target.value)}
             className="w-40 rounded-md border border-line bg-bg px-2 py-1 font-mono outline-none focus:border-neon"
           />
-          → <span className="font-mono text-xl text-money">{yearsFromAssets(assetsNum)}年</span>
+          → <span className="font-mono text-xl text-money">{Math.min(JAIL.perState, yearsFromAssets(assetsNum) + (debt ? 10 : 0))}年</span>
+        </label>
+        <label className="mt-2 flex items-center gap-2 text-sm">
+          <input type="checkbox" checked={debt} onChange={(e) => setDebt(e.target.checked)} className="accent-[#5cff8a]" />
+          Lenny への借金（$1,000,000）を返済済み（+10年。返済した$1,000,000は資産額に入れない）
         </label>
         <p className="mt-2 text-xs text-muted">
-          計算式: {JAIL.base}年 ＋ 資産 ${JAIL.perAmount.toLocaleString()} ごとに1年（最大{JAIL.perState}年）。ファン情報に基づく目安です。
+          計算式: 資産 ${JAIL.perAmount.toLocaleString()} ごとに1年（端数切り捨て・1州で最大{JAIL.perState}年）。ワイプの判決画面2回の実例と一致。上限の数値はファン情報。
         </p>
         <div className="mt-3 grid grid-cols-2 gap-2 text-sm sm:grid-cols-4">
           {[10, 20, 30, 40].map((y) => (
@@ -120,6 +135,68 @@ export default function JailExtras() {
         </div>
       </Section>
 
+      <Section title="判決画面（COURT RULING）の項目">
+        <p className="mb-2 text-xs text-muted">ワイプ後に出る判決画面の各項目と意味。例1・例2はプレイヤーの実際の判決（2026/11/23・11/30）。</p>
+        <h3 className="mb-1 text-sm font-bold text-neon">罪状（CHARGES）</h3>
+        <ul className="mb-3 space-y-1 text-sm">
+          {COURT.charges.map((c) => (
+            <li key={c.en} className="flex flex-wrap gap-x-2">
+              <span className="font-bold">{c.ja}</span>
+              <span className="font-mono text-xs text-gray-400">{c.en}</span>
+              <span className="text-xs text-muted">{c.note}</span>
+            </li>
+          ))}
+        </ul>
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[560px] text-sm">
+            <thead className="text-left text-xs text-muted">
+              <tr>
+                <th className="p-1.5">項目</th>
+                <th className="p-1.5">意味</th>
+                <th className="p-1.5 text-right">例1</th>
+                <th className="p-1.5 text-right">例2</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line/60">
+              {COURT.money.map((m, i) => (
+                <Fragment key={m.en}>
+                  {(i === 0 || COURT.money[i - 1].group !== m.group) && (
+                    <tr>
+                      <td colSpan={4} className="pt-3 text-xs font-bold text-neon">
+                        {m.group}
+                      </td>
+                    </tr>
+                  )}
+                  <tr>
+                    <td className="p-1.5">
+                      <span className="block font-bold">{m.ja}</span>
+                      <span className="block font-mono text-[11px] text-gray-400">{m.en}</span>
+                    </td>
+                    <td className="p-1.5 text-xs text-muted">{m.note}</td>
+                    <td className="p-1.5 text-right font-mono">{m.ex1}</td>
+                    <td className="p-1.5 text-right font-mono">{m.ex2}</td>
+                  </tr>
+                </Fragment>
+              ))}
+              {COURT.totals.map((t) => (
+                <tr key={t.label} className="font-bold">
+                  <td className="p-1.5" colSpan={2}>
+                    {t.label}
+                  </td>
+                  <td className="p-1.5 text-right font-mono text-money">{t.ex1}</td>
+                  <td className="p-1.5 text-right font-mono text-money">{t.ex2}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2 text-xs text-muted">
+          例1：$5,608,169 ÷ $500,000 → 11年。例2：借金返済の1,000,000を除いた $7,712,914 → 15年＋借金返済10年＝25年。罪状は2回とも年数に影響していない。
+        </p>
+        <p className="mt-1">
+          <SourceTag source={jailTimeGuide.sources[COURT.source]} />
+        </p>
+      </Section>
     </>
   );
 }
