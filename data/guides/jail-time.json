@@ -64,6 +64,11 @@
       "label": "ゲーム内のワイプ判決画面「COURT RULING」「TOTAL JAIL TIME」（プレイヤーのスクリーンショット・2026/11/23）",
       "url": "/changelog",
       "kind": "official"
+    },
+    "ingame-court-ruling-2": {
+      "label": "ゲーム内のワイプ判決画面「COURT RULING」2回目（プレイヤーのスクリーンショット・2026/11/30）",
+      "url": "/changelog",
+      "kind": "official"
     }
   },
   "sections": [
@@ -181,8 +186,24 @@
           "derived": true
         },
         {
-          "text": "罪状（CHARGES）の欄には、脱走 Escape（立証）、殺人16人 Murders（立証）、密輸品0個 Contraband（証拠不十分）が並ぶ。刑期は資産額だけで計算が合うので、罪状で年数が増えたかは不明。",
-          "source": "ingame-court-ruling",
+          "text": "2回目の判決：所持品 $1,758,131／車両 $80,000／建物 $354,000／銀行口座 $2,538,272／土地 $320,000／クランへの資金提供 $511／犯罪のつながり $2,572,000／賄賂 $90,000／第三者への高額送金（Large-value transfer to a third party）1,000,000。合計 $8,712,914 で刑期25年。",
+          "source": "ingame-court-ruling-2"
+        },
+        {
+          "text": "「第三者への高額送金 1,000,000」は Lenny への借金返済。これを除いた $7,712,914 ÷ $500,000 ＝ 15年（端数切り捨て）に、借金返済の+10年を足すと25年でぴったり合う。借金返済が+10年になることが判決で確認できた。",
+          "source": "ingame-court-ruling-2",
+          "derived": true,
+          "link": "/guides/map-motel"
+        },
+        {
+          "text": "「クランへの資金提供 $511」は、そのプレイヤーがクラン口座に入れた額（500＋10＋1）と一致。クランに入れたお金も資産として数えられる。",
+          "source": "ingame-court-ruling-2",
+          "derived": true,
+          "link": "/guides/clan-business"
+        },
+        {
+          "text": "罪状（脱走・殺人16〜18人・密輸品0〜16個）は「立証」でも年数は増えていない。2回とも資産額（と借金返済）だけで計算が合うので、罪状は刑期に影響しないと考えられる。",
+          "source": "ingame-court-ruling-2",
           "derived": true
         }
       ]
@@ -253,7 +274,6 @@
   "unknowns": [
     "資産額→年数の換算式・各上限は公式未発表（ファンサイトの値）",
     "権威によって解放されるタトゥーの段階",
-    "罪状（殺人・脱走・密輸品）が刑期に影響するか",
     "判決画面の「DISPUTE（異議）」を押すとどうなるか",
     "「犯罪のつながり」に何が含まれるか"
   ]

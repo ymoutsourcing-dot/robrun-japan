@@ -29,6 +29,11 @@
       "label": "ゲーム内のワイプ判決画面「COURT RULING」（プレイヤーのスクリーンショット・2026/11/23）",
       "url": "/guides/jail-time",
       "kind": "official"
+    },
+    "ingame-court-ruling-2": {
+      "label": "ゲーム内のワイプ判決画面「COURT RULING」2回目（プレイヤーのスクリーンショット・2026/11/30）",
+      "url": "/changelog",
+      "kind": "official"
     }
   },
   "sections": [
@@ -103,9 +108,8 @@
           "source": "ingame-clan"
         },
         {
-          "text": "ワイプの判決画面には「クランへの資金提供（Funding criminal clans）」の欄があり、服役年数の計算に入る。クランに入れたお金も、ワイプ時の資産として数えられると考えられる。",
-          "source": "ingame-court-ruling",
-          "derived": true,
+          "text": "クランに入れたお金は、ワイプ時の資産として数えられる。判決画面の「クランへの資金提供（Funding criminal clans）」が、そのプレイヤーの入金額（$511）と一致した。",
+          "source": "ingame-court-ruling-2",
           "link": "/guides/jail-time"
         }
       ]
