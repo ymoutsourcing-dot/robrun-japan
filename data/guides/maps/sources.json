@@ -108,5 +108,10 @@
     "label": "プレイヤー報告（集落オーナーの税収・2026/12/01）",
     "url": "/changelog",
     "kind": "fan"
+  },
+  "player-map-icons": {
+    "label": "プレイヤー報告（Looty Bay のマップのアイコン・2026/12/01）",
+    "url": "/changelog",
+    "kind": "fan"
   }
 }
