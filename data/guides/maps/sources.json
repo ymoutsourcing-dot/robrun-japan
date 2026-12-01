@@ -103,5 +103,10 @@
     "label": "ゲーム内の Looty Bay の地図（プレイヤーのスクリーンショット・2026/11/28）",
     "url": "/guides/map-looty-bay",
     "kind": "official"
+  },
+  "player-settlement-tax": {
+    "label": "プレイヤー報告（集落オーナーの税収・2026/12/01）",
+    "url": "/changelog",
+    "kind": "fan"
   }
 }
