@@ -8,8 +8,8 @@ import jailJson from "../../../data/guides/jail-time.json";
 
 interface CourtItems {
   charges: { en: string; ja: string; note: string }[];
-  money: { group: string; en: string; ja: string; note: string; ex1: string; ex2: string }[];
-  totals: { label: string; ex1: string; ex2: string }[];
+  money: { group: string; en: string; ja: string; note: string; ex1: string; ex2: string; ex3?: string }[];
+  totals: { label: string; ex1: string; ex2: string; ex3?: string }[];
   source: string;
 }
 const COURT = (jailJson as unknown as { courtItems: CourtItems }).courtItems;
@@ -56,7 +56,7 @@ export default function JailExtras() {
           <span className="text-xs text-muted">（刑務所の画面上部に表示。ブラウザに保存されます）</span>
         </label>
         <div className="mt-3 overflow-x-auto">
-          <table className="w-full min-w-[560px] text-sm">
+          <table className="w-full min-w-[660px] text-sm">
             <thead className="text-left text-xs text-muted">
               <tr>
                 <th className="p-1.5">Shipments</th>
@@ -136,7 +136,7 @@ export default function JailExtras() {
       </Section>
 
       <Section title="判決画面（COURT RULING）の項目">
-        <p className="mb-2 text-xs text-muted">ワイプ後に出る判決画面の各項目と意味。例1・例2はプレイヤーの実際の判決（2026/11/23・11/30）。</p>
+        <p className="mb-2 text-xs text-muted">ワイプ後に出る判決画面の各項目と意味。例1〜3はプレイヤーの実際の判決（2026/11/23・11/30・12/07）。</p>
         <h3 className="mb-1 text-sm font-bold text-neon">罪状（CHARGES）</h3>
         <ul className="mb-3 space-y-1 text-sm">
           {COURT.charges.map((c) => (
@@ -148,13 +148,14 @@ export default function JailExtras() {
           ))}
         </ul>
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[560px] text-sm">
+          <table className="w-full min-w-[660px] text-sm">
             <thead className="text-left text-xs text-muted">
               <tr>
                 <th className="p-1.5">項目</th>
                 <th className="p-1.5">意味</th>
                 <th className="p-1.5 text-right">例1</th>
                 <th className="p-1.5 text-right">例2</th>
+                <th className="p-1.5 text-right">例3</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-line/60">
@@ -162,7 +163,7 @@ export default function JailExtras() {
                 <Fragment key={m.en}>
                   {(i === 0 || COURT.money[i - 1].group !== m.group) && (
                     <tr>
-                      <td colSpan={4} className="pt-3 text-xs font-bold text-neon">
+                      <td colSpan={5} className="pt-3 text-xs font-bold text-neon">
                         {m.group}
                       </td>
                     </tr>
@@ -175,6 +176,7 @@ export default function JailExtras() {
                     <td className="p-1.5 text-xs text-muted">{m.note}</td>
                     <td className="p-1.5 text-right font-mono">{m.ex1}</td>
                     <td className="p-1.5 text-right font-mono">{m.ex2}</td>
+                    <td className="p-1.5 text-right font-mono">{m.ex3 ?? "—"}</td>
                   </tr>
                 </Fragment>
               ))}
@@ -185,13 +187,14 @@ export default function JailExtras() {
                   </td>
                   <td className="p-1.5 text-right font-mono text-money">{t.ex1}</td>
                   <td className="p-1.5 text-right font-mono text-money">{t.ex2}</td>
+                  <td className="p-1.5 text-right font-mono text-money">{t.ex3 ?? "—"}</td>
                 </tr>
               ))}
             </tbody>
           </table>
         </div>
         <p className="mt-2 text-xs text-muted">
-          例1：$5,608,169 ÷ $500,000 → 11年。例2：借金返済の1,000,000を除いた $7,712,914 → 15年＋借金返済10年＝25年。罪状は2回とも年数に影響していない。
+          例1：$5,608,169 ÷ $500,000 → 11年。例2：借金返済の1,000,000を除いた $7,712,914 → 15年＋借金返済10年＝25年。例3：$33,007,264 は66年分だが、1州の上限40年。罪状は3回とも年数に影響していない。
         </p>
         <p className="mt-1">
           <SourceTag source={jailTimeGuide.sources[COURT.source]} />
