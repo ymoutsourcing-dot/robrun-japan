@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { ChevronDown, ExternalLink, Info, Search } from "lucide-react";
 import json from "../../data/source/collections.source.json";
-import { lootById, ObtainLines, obtainText as obtainTextOf } from "../components/ObtainInfo";
+import { LootIcon, lootById, ObtainLines, obtainText as obtainTextOf } from "../components/ObtainInfo";
 import { money, RARITY_COLOR, RARITY_JA } from "../lib/format";
 import { displayNameJa, getItem } from "../lib/data";
 import { Section } from "../components/ui";
@@ -57,6 +57,7 @@ function IngredientRow({ x }: { x: Ingredient }) {
         aria-expanded={open}
         className={`group flex w-full flex-wrap items-center gap-x-2 gap-y-0.5 rounded px-1 py-0.5 text-left hover:bg-bg-hover ${open ? "bg-bg-hover" : ""}`}
       >
+        <LootIcon id={x.id} size={26} />
         <Rarity r={x.rarity} />
         <span className={`min-w-0 flex-1 basis-[55%] truncate sm:basis-0 group-hover:text-neon ${open ? "text-neon" : ""}`}>
           {x.nameJa ? (
@@ -152,7 +153,7 @@ export default function CollectionsPage() {
               に指定の品物を集めて入れると、コレクション箱（積荷）になる。箱は材料をばらで売るよりずっと高い。
             </p>
             <p className="text-xs text-muted">
-              どのレシピが出るかは、空いているスロットと進行状況で決まる（ゲームデータの注記）。材料名の右の種別（美術品・宝飾品など）は本サイトがアイテムの種類で分けたもの。材料の行を押すと、説明文（英語原文）・売値・入手場所（強盗スポット／店／ランダム）が開く。日本語名がない品物は英語名のみ表示。売値は故買屋・悪名レベル1。
+              どのレシピが出るかは、空いているスロットと進行状況で決まる（ゲームデータの注記）。材料名の右の種別（美術品・宝飾品など）は本サイトがアイテムの種類で分けたもの。材料の行を押すと、説明文（英語原文）・売値・入手場所（強盗スポット／店／ランダム）が開く。日本語名がない品物は英語名のみ表示。売値は故買屋・悪名レベル1。アイコンはプレイヤー提供のゲーム画面から切り抜いたもので、まだ一部だけ。
             </p>
             <a href={data.source.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-xs text-sky-300 hover:underline">
               出典：{data.source.name}（ゲームファイル由来・{data.source.retrievedAt}取得） <ExternalLink size={11} />

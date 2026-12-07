@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { MapPin, ShoppingCart, Shuffle, Sparkles } from "lucide-react";
 import lootJson from "../../data/source/loot-items.json";
 import shipObtainJson from "../../data/source/shipments-obtain.json";
+import lootIconsJson from "../../data/source/loot-icons.json";
 import { tipsData } from "../lib/tips";
 import { money } from "../lib/format";
 
@@ -27,6 +28,17 @@ export interface LootItem {
 
 export const lootItems = (lootJson as unknown as { items: LootItem[] }).items;
 export const lootById = new Map(lootItems.map((i) => [i.id, i]));
+/** アイコンがあるアイテム（プレイヤーのスクショから切り抜き） */
+const LOOT_ICONS = new Set((lootIconsJson as { ids: string[] }).ids);
+
+/** 拾える品のアイコン（無ければ空の枠） */
+export function LootIcon({ id, size = 28 }: { id: string; size?: number }) {
+  return LOOT_ICONS.has(id) ? (
+    <img src={`/icons/${id}.webp`} alt="" width={size} height={size} loading="lazy" className="shrink-0 rounded" style={{ width: size, height: size }} />
+  ) : (
+    <span className="inline-block shrink-0 rounded border border-dashed border-line/70" style={{ width: size, height: size }} aria-hidden />
+  );
+}
 /** Shipments アイテムのうち店で買える・強盗スポットで見つかるもの */
 export const shipmentObtain = (shipObtainJson as unknown as { items: Record<string, Obtain> }).items;
 

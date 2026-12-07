@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { ChevronDown, MapPin, Search, ShoppingCart, Shuffle, Sparkles, X } from "lucide-react";
-import { lootItems, ObtainLines, obtainText, type LootItem } from "./ObtainInfo";
+import { LootIcon, lootItems, ObtainLines, obtainText, type LootItem } from "./ObtainInfo";
 import { money, RARITY_COLOR, RARITY_JA } from "../lib/format";
 
 const cap = (r: string) => r.charAt(0).toUpperCase() + r.slice(1);
@@ -24,6 +24,7 @@ function Row({ it }: { it: LootItem }) {
         aria-expanded={open}
         className={`group flex w-full flex-wrap items-center gap-x-2 gap-y-0.5 px-2 py-1.5 text-left hover:bg-bg-hover ${open ? "bg-bg-hover" : ""}`}
       >
+        <LootIcon id={it.id} size={30} />
         <Rarity r={it.rarity} />
         <span className={`min-w-0 flex-1 basis-[55%] truncate sm:basis-0 group-hover:text-neon ${open ? "text-neon" : ""}`}>
           {it.nameJa ? (
@@ -102,7 +103,7 @@ export default function LootTable() {
   return (
     <div>
       <p className="mb-3 text-sm text-muted">
-        強盗で拾う品・店で買える品など、研究ツリー以外のアイテム {lootItems.length} 種。行を押すと説明文と入手場所が開きます。種別（美術品・宝飾品など）は本サイトがアイテムの種類で分けたもの。
+        強盗で拾う品・店で買える品など、研究ツリー以外のアイテム {lootItems.length} 種。行を押すと説明文と入手場所が開きます。種別（美術品・宝飾品など）は本サイトがアイテムの種類で分けたもの。アイコンはプレイヤー提供のゲーム画面から切り抜いたもので、まだ一部だけ。
       </p>
       <div className="mb-3 grid gap-2 rounded-xl border border-line bg-bg-panel p-3 sm:grid-cols-2 lg:grid-cols-4">
         <div className="relative sm:col-span-2">
