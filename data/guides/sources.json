@@ -388,5 +388,15 @@
     "label": "Rob Run Guide「Looty Bay」マップの店の品ぞろえ・値段（ゲームファイル由来）",
     "url": "https://robrunguide.app/en-US/map/looty-bay",
     "kind": "data"
+  },
+  "ingame-escape-select": {
+    "label": "ゲーム内の「CHOOSE WHO TO ESCAPE WITH」画面（プレイヤーのスクリーンショット・2026/12/07）",
+    "url": "/changelog",
+    "kind": "official"
+  },
+  "ingame-court-ruling-3": {
+    "label": "ゲーム内のワイプ判決画面「COURT RULING」3回目（プレイヤーのスクリーンショット・2026/12/07）",
+    "url": "/changelog",
+    "kind": "official"
   }
 }

@@ -50,6 +50,11 @@
         {
           "text": "買ったのに届かないときは、ゲームを再起動してゲーム内メールを確認。それでもなければ領収書を添えてサポートへ。",
           "source": "kefir-missing-purchase"
+        },
+        {
+          "text": "課金の合計が$17.99以上になると、チート対策の「VETERANS（ベテラン）」サーバーに入れる条件の1つを満たす（服役年数500年以上でも可。どちらの場合も TPM 2.0 と Secure Boot が必要）。",
+          "source": "ingame-escape-select",
+          "link": "/guides/wipe"
         }
       ]
     },
