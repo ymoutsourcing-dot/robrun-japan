@@ -121,6 +121,8 @@ export const productionGuide = withShared(productionJson as unknown as Productio
 export interface MapPlace {
   nameJa: string;
   nameEn?: string;
+  /** ゲーム内の効果の一文（英語） */
+  buffEn?: string;
   whatJa: string;
   source: string;
   link?: string;
@@ -135,6 +137,7 @@ export interface MapDistrict {
 }
 export type MapGuide = Guide & {
   placesTitle?: string;
+  placesNote?: string;
   places?: MapPlace[];
   districtsTitle?: string;
   districtsSources?: string[];

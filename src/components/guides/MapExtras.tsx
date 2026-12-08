@@ -50,6 +50,7 @@ export default function MapExtras({ guide: g }: { guide: MapGuide }) {
 
       {g.places && (
         <Section title={g.placesTitle ?? "施設"}>
+          {g.placesNote && <p className="mb-1 text-xs text-muted">{g.placesNote}</p>}
           <ul className="divide-y divide-line/60">
             {g.places.map((p) => (
               <li key={p.nameJa} className="py-2 text-sm">
@@ -57,6 +58,7 @@ export default function MapExtras({ guide: g }: { guide: MapGuide }) {
                   <span className="font-bold">{p.nameJa}</span>
                   {p.nameEn && <span className="ml-2 font-mono text-xs text-gray-300">{p.nameEn}</span>}
                 </p>
+                {p.buffEn && <p className="mt-0.5 font-mono text-xs text-neon/90">“{p.buffEn}”</p>}
                 <p className="mt-0.5 leading-relaxed">
                   {p.whatJa}
                   {p.link && (
