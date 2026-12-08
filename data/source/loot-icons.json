@@ -4,6 +4,7 @@
   "updatedAt": "2026-12-07"
  },
  "ids": [
+  "alcohol_10",
   "alcohol_3",
   "alcohol_7",
   "alcohol_9",
@@ -35,6 +36,7 @@
   "equip_carbine_1",
   "equip_carbine_2",
   "equipment_1",
+  "equipment_10",
   "equipment_2",
   "equipment_4",
   "gun_grease_1",
@@ -45,6 +47,7 @@
   "jewelry_pouch_1",
   "laptop_1",
   "lighter_1",
+  "lighter_3",
   "necklace_5",
   "perfume_4",
   "pharma_pack_1",
