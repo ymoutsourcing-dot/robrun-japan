@@ -528,7 +528,7 @@ function LabTotal({ mode }: { mode: SpeedMode }) {
 
 /** 生産設備ガイド：栽培・冷凍・反応炉の計算機 */
 export default function ProductionExtras() {
-  const [mode, setMode] = useState<SpeedMode>("reduce");
+  const mode: SpeedMode = "reduce";
   return (
     <AccordionProvider>
       <div className="flex gap-2 rounded-lg border border-money/50 bg-money/5 p-3 text-sm">
@@ -540,26 +540,13 @@ export default function ProductionExtras() {
       </div>
       <Plantation mode={mode} />
       <Section title="強化パーツの「+%」の計算方式">
-        <div className="flex flex-wrap gap-2 text-sm">
-          {(
-            [
-              ["reduce", "時間が%だけ短くなる", "例：60分・+20% → 48分"],
-              ["rate", "速さが%だけ上がる", "例：60分・+20% → 50分"],
-            ] as const
-          ).map(([k, label, ex]) => (
-            <button
-              key={k}
-              onClick={() => setMode(k)}
-              className={`rounded-md border px-3 py-1.5 text-left ${mode === k ? "border-neon bg-neon/10 text-neon" : "border-line text-muted"}`}
-            >
-              {label}
-              <span className="block text-[11px] opacity-80">{ex}</span>
-            </button>
-          ))}
-        </div>
-        <p className="mt-2 text-xs text-muted">
-          プレイヤー報告：貨物作業台（基本ちょうど30分）に錠前工具セット（+20%）を付けたら24分。「時間が短くなる」方式（30×0.8＝24）で確定としています。複数パーツの効果は%を足し算（栽培テーブルに扇風機＋ウォーターポンプで60分→約44分、プレイヤー確認済み）。
+        <p className="text-sm">
+          <span className="font-bold text-neon">時間が%だけ短くなる（%は足し算）</span>で確定。このページの計算はすべてこの方式です。
         </p>
+        <ul className="mt-1 list-disc space-y-0.5 pl-5 text-xs text-muted">
+          <li>貨物作業台：基本30分 → 錠前工具セット（+20%）で24分（30×0.8）。プレイヤー確認。</li>
+          <li>栽培テーブル：基本60分 → 扇風機（+12%）＋ウォーターポンプ（+14%）で約44分（60×0.74）。プレイヤー確認。</li>
+        </ul>
       </Section>
       <LabTotal mode={mode} />
       <Freezer mode={mode} />
