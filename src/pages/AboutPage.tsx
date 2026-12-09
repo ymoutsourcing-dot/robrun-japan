@@ -110,6 +110,11 @@ export default function AboutPage() {
         </ul>
       </Section>
 
+      <Section title="アクセス数の計測">
+        <p className="text-sm leading-relaxed">
+          サイトの改善のため、Vercel Web Analytics でページの閲覧数を計測しています（どのページが見られたか・国・端末の種類・参照元など）。Cookie は使わず、個人を特定する情報は集めません。研究進捗などの保存データ（このブラウザの LocalStorage）は送信していません。
+        </p>
+      </Section>
       <Section title="誤りの報告">
         <p className="text-sm">
           ゲーム内の表示と異なる点があれば、アイテム名・ゲーム内のスクリーンショット・確認日をお知らせください。確認後に「検証済み」として反映します。
