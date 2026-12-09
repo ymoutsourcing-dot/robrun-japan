@@ -538,6 +538,7 @@ export default function ProductionExtras() {
           成長株・試薬の入手コスト、悪名ボーナス、集落ボーナスは含みません。前提と出典は下にまとめています。
         </p>
       </div>
+      <Plantation mode={mode} />
       <Section title="強化パーツの「+%」の計算方式">
         <div className="flex flex-wrap gap-2 text-sm">
           {(
@@ -557,11 +558,10 @@ export default function ProductionExtras() {
           ))}
         </div>
         <p className="mt-2 text-xs text-muted">
-          プレイヤー報告：貨物作業台（基本ちょうど30分）に錠前工具セット（+20%）を付けたら24分。「時間が短くなる」方式（30×0.8＝24）で確定としています。複数パーツの効果は合計%として計算（2つ目のパーツでの確認は未実施）。
+          プレイヤー報告：貨物作業台（基本ちょうど30分）に錠前工具セット（+20%）を付けたら24分。「時間が短くなる」方式（30×0.8＝24）で確定としています。複数パーツの効果は%を足し算（栽培テーブルに扇風機＋ウォーターポンプで60分→約44分、プレイヤー確認済み）。
         </p>
       </Section>
       <LabTotal mode={mode} />
-      <Plantation mode={mode} />
       <Freezer mode={mode} />
       <Reactor />
       <p className="text-xs text-muted">
