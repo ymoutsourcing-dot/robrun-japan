@@ -123,6 +123,8 @@ export interface MapPlace {
   nameEn?: string;
   /** ゲーム内の効果の一文（英語） */
   buffEn?: string;
+  /** マップのアイコン画像 */
+  icon?: string;
   whatJa: string;
   source: string;
   link?: string;
