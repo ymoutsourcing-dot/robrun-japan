@@ -538,7 +538,6 @@ export default function ProductionExtras() {
           成長株・試薬の入手コスト、悪名ボーナス、集落ボーナスは含みません。前提と出典は下にまとめています。
         </p>
       </div>
-      <Plantation mode={mode} />
       <Section title="強化パーツの「+%」の計算方式">
         <p className="text-sm">
           <span className="font-bold text-neon">時間が%だけ短くなる（%は足し算）</span>で確定。このページの計算はすべてこの方式です。
@@ -548,6 +547,7 @@ export default function ProductionExtras() {
           <li>栽培テーブル：基本60分 → 扇風機（+12%）＋ウォーターポンプ（+14%）で約44分（60×0.74）。プレイヤー確認。</li>
         </ul>
       </Section>
+      <Plantation mode={mode} />
       <LabTotal mode={mode} />
       <Freezer mode={mode} />
       <Reactor />
