@@ -398,5 +398,10 @@
     "label": "ゲーム内のワイプ判決画面「COURT RULING」3回目（プレイヤーのスクリーンショット・2026/12/07）",
     "url": "/changelog",
     "kind": "official"
+  },
+  "ingame-lootybay-entry": {
+    "label": "ゲーム内の Looty Bay 入場画面（MIXED／SOLO・プレイヤーのスクリーンショット・2026/12/10）",
+    "url": "/changelog",
+    "kind": "official"
   }
 }

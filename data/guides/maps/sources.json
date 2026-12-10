@@ -113,5 +113,10 @@
     "label": "プレイヤー報告（Looty Bay のマップのアイコン・2026/12/01）",
     "url": "/changelog",
     "kind": "fan"
+  },
+  "ingame-lootybay-entry": {
+    "label": "ゲーム内の Looty Bay 入場画面（MIXED／SOLO・プレイヤーのスクリーンショット・2026/12/10）",
+    "url": "/changelog",
+    "kind": "official"
   }
 }
