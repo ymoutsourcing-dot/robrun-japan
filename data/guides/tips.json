@@ -3502,9 +3502,10 @@
       "link": "/guides/police"
     },
     {
-      "text": "MIXED（混在）にソロで入ると HARD MODE で、最初から悪名レベル5（追加ルート+50%・積荷の売値+25%・略奪品の売値+50%）。デュオも高めのレベルから始まる。ソロだけの「SOLO VS SOLO」（期間限定）を選ぶとボーナスなし。",
+      "text": "MIXED（混在）にソロで入ると HARD MODE で、最初から悪名レベル5（追加ルート+50%・積荷の売値+25%・略奪品の売値+50%）。デュオも高めのレベルから始まる。ソロだけの「SOLO VS SOLO」（期間限定）を選ぶとボーナスなし。ソロモードは公式によると一時的なもので、パーティー参加中は入れず、警官は3人に減る。",
       "sources": [
-        "ingame-lootybay-entry"
+        "ingame-lootybay-entry",
+        "x-solo-mode"
       ],
       "link": "/guides/money"
     },

@@ -403,5 +403,10 @@
     "label": "ゲーム内の Looty Bay 入場画面（MIXED／SOLO・プレイヤーのスクリーンショット・2026/12/10）",
     "url": "/changelog",
     "kind": "official"
+  },
+  "x-solo-mode": {
+    "label": "公式X（@ROBRUNGame）アップデート情報：一時的なソロモード（2026/12/10）",
+    "url": "https://x.com/ROBRUNGame",
+    "kind": "official"
   }
 }
