@@ -408,5 +408,10 @@
     "label": "公式X（@ROBRUNGame）アップデート情報：一時的なソロモード（2026/12/10）",
     "url": "https://x.com/ROBRUNGame",
     "kind": "official"
+  },
+  "ingame-court-ruling-4": {
+    "label": "ゲーム内のワイプ判決画面「COURT RULING」4回目（プレイヤーのスクリーンショット・2026/12/14）",
+    "url": "/changelog",
+    "kind": "official"
   }
 }
