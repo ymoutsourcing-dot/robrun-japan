@@ -33,7 +33,32 @@
    "name": "Bag",
    "value": 496832,
    "contents": "収穫袋など（キャラクターが持っている分）"
+  },
+  {
+   "name": "Small Storage",
+   "value": 990159,
+   "contents": "武器・手榴弾・収穫袋・札束$25,000・カジノチップなど"
+  },
+  {
+   "name": "Large Storage",
+   "value": 2692080,
+   "contents": "ボディアーマー2着・武器1丁"
+  },
+  {
+   "name": "Large Safe",
+   "value": 104784,
+   "contents": "アンコモン（緑）の売り物（酒・宝飾品・医療品など）"
+  },
+  {
+   "name": "Large Safe",
+   "value": 1250728,
+   "contents": "エピック（紫）の売り物"
+  },
+  {
+   "name": "Large Safe",
+   "value": 1331796,
+   "contents": "エピック（紫）の売り物・MSR PRO Laptop など"
   }
  ],
- "total": 5024542
+ "total": 11394089
 }
