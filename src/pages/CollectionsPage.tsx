@@ -90,6 +90,81 @@ function IngredientRow({ x }: { x: Ingredient }) {
   );
 }
 
+interface ItemUse {
+  x: Ingredient;
+  uses: { c: Collection; qty: number }[];
+}
+/** 材料ごとにまとめた一覧（どのレシピで何個使うか） */
+const ITEMS: ItemUse[] = (() => {
+  const m = new Map<string, ItemUse>();
+  for (const c of data.collections)
+    for (const x of c.ingredients) {
+      const u = m.get(x.id) ?? { x, uses: [] };
+      u.uses.push({ c, qty: x.qty });
+      m.set(x.id, u);
+    }
+  return [...m.values()];
+})();
+const CRATE_ORDER = ["Collection Crate", "Rare Collection Crate", "Unique Collection Crate"];
+const CRATE_SHORT: Record<string, string> = { "Collection Crate": "通常", "Rare Collection Crate": "レア", "Unique Collection Crate": "ユニーク" };
+
+function ItemUseRow({ u, onPick }: { u: ItemUse; onPick: (name: string) => void }) {
+  const [open, setOpen] = useState(false);
+  const { x } = u;
+  const total = u.uses.reduce((s, e) => s + e.qty, 0);
+  return (
+    <li>
+      <button
+        type="button"
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+        className={`group flex w-full flex-wrap items-center gap-x-2 gap-y-0.5 px-2 py-1.5 text-left hover:bg-bg-hover ${open ? "bg-bg-hover" : ""}`}
+      >
+        <LootIcon id={x.id} size={30} />
+        <Rarity r={x.rarity} />
+        <span className={`min-w-0 flex-1 basis-[50%] truncate sm:basis-0 group-hover:text-neon ${open ? "text-neon" : ""}`}>
+          {x.nameJa ? (
+            <>
+              {x.nameJa} <span className="font-mono text-[11px] text-gray-400">{x.nameEn}</span>
+            </>
+          ) : (
+            <span className="font-mono">{x.nameEn}</span>
+          )}
+        </span>
+        <span className="ml-auto flex shrink-0 items-center gap-2">
+          <span className="rounded bg-white/5 px-1.5 text-[11px] text-sky-200">{x.kindJa}</span>
+          <span className="flex gap-0.5">
+            {u.uses.map((e) => (
+              <span key={e.c.id} className={`rounded border px-1 text-[10px] ${RARITY_COLOR[cap(e.c.crateRarity)] ?? ""}`}>
+                {CRATE_SHORT[e.c.crateEn]}×{e.qty}
+              </span>
+            ))}
+          </span>
+          <span className="w-16 text-right font-mono text-xs text-muted">{x.sale != null ? money(x.sale) : "—"}</span>
+          <ChevronDown size={13} className={`shrink-0 text-muted transition-transform ${open ? "rotate-180 text-neon" : ""}`} />
+        </span>
+      </button>
+      {open && (
+        <div className="mx-2 mb-2 space-y-1 border-l-2 border-neon/60 bg-bg py-1.5 pl-2 pr-1 text-xs">
+          {x.descEn && <p className="italic text-gray-300">“{x.descEn}”</p>}
+          <p>
+            使うレシピ（合計{total}個）：
+            {u.uses.map((e) => (
+              <span key={e.c.id} className="ml-1">
+                {CRATE_JA[e.c.crateEn] ?? e.c.crateEn} {money(e.c.crateValue)}（{e.c.id}）×{e.qty}
+              </span>
+            ))}
+            <button type="button" onClick={() => onPick(x.nameEn)} className="ml-2 text-sky-300 underline">
+              このレシピを表示
+            </button>
+          </p>
+          <ObtainLines o={lootById.get(x.id)?.obtain} />
+        </div>
+      )}
+    </li>
+  );
+}
+
 function Card({ c }: { c: Collection }) {
   const known = c.ingredients.every((x) => x.sale != null);
   const cost = c.ingredients.reduce((s, x) => s + (x.sale ?? 0) * x.qty, 0);
@@ -131,6 +206,23 @@ export default function CollectionsPage() {
   const [params] = useSearchParams();
   const [q, setQ] = useState(params.get("q") ?? "");
   const [crate, setCrate] = useState("all");
+  const [view, setView] = useState<"recipes" | "items">(params.get("view") === "items" ? "items" : "recipes");
+  const [kind, setKind] = useState("all");
+  const items = useMemo(() => {
+    const s = q.trim().toLowerCase();
+    return ITEMS.filter(
+      (u) =>
+        (crate === "all" || u.uses.some((e) => e.c.crateEn === crate)) &&
+        (kind === "all" || u.x.kindJa === kind) &&
+        (!s || u.x.nameEn.toLowerCase().includes(s) || (u.x.nameJa ?? "").includes(q.trim()) || u.x.kindJa.includes(q.trim()) || obtainText(u.x.id).includes(q.trim())),
+    ).sort(
+      (a, b) =>
+        Math.min(...a.uses.map((e) => CRATE_ORDER.indexOf(e.c.crateEn))) - Math.min(...b.uses.map((e) => CRATE_ORDER.indexOf(e.c.crateEn))) ||
+        a.x.kindJa.localeCompare(b.x.kindJa, "ja") ||
+        (b.x.sale ?? 0) - (a.x.sale ?? 0),
+    );
+  }, [q, crate, kind]);
+  const kinds = [...new Set(ITEMS.map((u) => u.x.kindJa))].sort((a, b) => a.localeCompare(b, "ja"));
   const list = useMemo(() => {
     const s = q.trim().toLowerCase();
     return [...data.collections].sort((a, b) => Number(a.id.split("_")[1]) - Number(b.id.split("_")[1])).filter(
@@ -184,13 +276,61 @@ export default function CollectionsPage() {
         </select>
       </div>
 
-      <Section title={`レシピ（${list.length}件）`}>
-        <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
-          {list.map((c) => (
-            <Card key={c.id} c={c} />
-          ))}
-        </ul>
-      </Section>
+      <div className="flex gap-1 border-b border-line" role="tablist">
+        {(
+          [
+            ["recipes", `レシピ別（${data.collections.length}）`],
+            ["items", `アイテム別（${ITEMS.length}）`],
+          ] as const
+        ).map(([k, label]) => (
+          <button
+            key={k}
+            role="tab"
+            aria-selected={view === k}
+            onClick={() => setView(k)}
+            className={`-mb-px rounded-t-md border px-3 py-1.5 text-sm ${view === k ? "border-line border-b-bg bg-bg font-bold text-neon" : "border-transparent text-muted hover:text-white"}`}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+      {view === "recipes" ? (
+        <Section title={`レシピ（${list.length}件）`}>
+          <ul className="grid grid-cols-1 gap-3 md:grid-cols-2">
+            {list.map((c) => (
+              <Card key={c.id} c={c} />
+            ))}
+          </ul>
+        </Section>
+      ) : (
+        <Section title={`コレクションに使うアイテム（${items.length}種）`}>
+          <div className="mb-2 flex flex-wrap items-center gap-2 text-xs text-muted">
+            <select value={kind} onChange={(e) => setKind(e.target.value)} className="rounded-md border border-line bg-bg-card px-2 py-1 text-sm text-white">
+              <option value="all">種別: すべて</option>
+              {kinds.map((k) => (
+                <option key={k} value={k}>
+                  {k}
+                </option>
+              ))}
+            </select>
+            <span>右のタグは使う箱と個数（通常＝$50,000／レア＝$150,000／ユニーク＝$500,000）。行を押すと入手場所と使うレシピ。</span>
+          </div>
+          <ul className="divide-y divide-line/60 overflow-hidden rounded-xl border border-line bg-bg-card text-sm">
+            {items.map((u) => (
+              <ItemUseRow
+                key={u.x.id}
+                u={u}
+                onPick={(name) => {
+                  setQ(name);
+                  setView("recipes");
+                }}
+              />
+            ))}
+          </ul>
+          {items.length === 0 && <p className="p-6 text-center text-muted">条件に一致するアイテムがありません。</p>}
+        </Section>
+      )}
     </div>
   );
 }
