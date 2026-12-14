@@ -58,7 +58,22 @@
    "name": "Large Safe",
    "value": 1331796,
    "contents": "エピック（紫）の売り物・MSR PRO Laptop など"
+  },
+  {
+   "name": "Large Safe",
+   "value": 1954104,
+   "contents": "レジェンダリー（黄）の売り物（結晶袋・酒・宝飾品など）"
+  },
+  {
+   "name": "Large Safe",
+   "value": 437920,
+   "contents": "武器・結晶袋・カジノチップ・手榴弾など"
   }
  ],
- "total": 11394089
+ "total": 13786113,
+ "bankShown": {
+  "value": 2668220,
+  "note": "Shipments 画面右上の表示額（銀行残高と考えられる）"
+ },
+ "research": "Shipments 画面のスクリーンショットあり（研究済みの項目が明るく表示）。研究費の合計は未集計。"
 }
