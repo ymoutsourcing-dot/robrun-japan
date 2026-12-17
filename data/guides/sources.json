@@ -418,5 +418,10 @@
     "label": "プレイヤー報告（ソロモードの街でのクランの動き・2026/12/17）",
     "url": "/changelog",
     "kind": "fan"
+  },
+  "fyi-servers": {
+    "label": "robrun.fyi「How to change servers」（パーティーは最大3人・Kefir公式ヘルプを引用）",
+    "url": "https://robrun.fyi/how-to-change-servers",
+    "kind": "fan"
   }
 }
