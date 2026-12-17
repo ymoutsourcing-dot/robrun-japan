@@ -3949,6 +3949,14 @@
         "player-report"
       ],
       "link": "/shipments"
+    },
+    {
+      "text": "ソロモード（SOLO VS SOLO）でも、同じクランの人が1人ずつ入って中で合流していることがある（公式はパーティーを締め出すだけで、クランは対象外）。3人組で動くクランの報告あり。「全員ソロ」と油断しない。",
+      "sources": [
+        "player-solo-clan",
+        "x-solo-mode"
+      ],
+      "derived": true
     }
   ]
 }

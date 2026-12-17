@@ -413,5 +413,10 @@
     "label": "ゲーム内のワイプ判決画面「COURT RULING」4回目（プレイヤーのスクリーンショット・2026/12/14）",
     "url": "/changelog",
     "kind": "official"
+  },
+  "player-solo-clan": {
+    "label": "プレイヤー報告（ソロモードの街でのクランの動き・2026/12/17）",
+    "url": "/changelog",
+    "kind": "fan"
   }
 }
